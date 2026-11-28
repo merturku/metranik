@@ -3982,6 +3982,34 @@ const EV_GECE_PANJUR_ISI_TASARRUFU: ModuleEntry = {
   standard: "TS 825 / TS EN ISO 6946",
 };
 
+const GOMULU_BORU_ISI_KAYBI: ModuleEntry = {
+  id: "gomulu-boru-isi-kaybi",
+  title: "Gömülü (Toprak Altı) Boru Isı Kaybı",
+  href: "/gomulu-boru-isi-kaybi",
+  standard: "Şekil faktörü (Incropera Tablo 4.1)",
+};
+
+const KOLON_BRESLER_BIAKSIYEL_YUK: ModuleEntry = {
+  id: "kolon-bresler-biaksiyel-yuk",
+  title: "Çift Eksenli Eğilmeli Kolon Kapasitesi (Bresler)",
+  href: "/kolon-bresler-biaksiyel-yuk",
+  standard: "Bresler karşılıklı yük yöntemi",
+};
+
+const KONDANSATOR_KABLO_SALTER_AKIMI: ModuleEntry = {
+  id: "kondansator-kablo-salter-akimi",
+  title: "Kondansatör Kolu Kablo ve Şalter Tasarım Akımı",
+  href: "/kondansator-kablo-salter-akimi",
+  standard: "IEC 60831-1 / IEC 60364-5-55",
+};
+
+const EV_KONUT_HAVALANDIRMA_ASHRAE622: ModuleEntry = {
+  id: "ev-konut-havalandirma-ashrae622",
+  title: "Konut Genel Havalandırma Debisi (ASHRAE 62.2)",
+  href: "/ev-konut-havalandirma-ashrae622",
+  standard: "ASHRAE 62.2-2016",
+};
+
 export const MODUL_GRUPLARI: ModuleGroup[] = [
   {
     label: "Mekanik Tesisat",
@@ -4097,6 +4125,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           YAGMUR_SUYU_DEBISI,
           ATIK_SU_DEBISI,
           SICAK_SU_SIRKULASYON_DEBISI,
+          GOMULU_BORU_ISI_KAYBI,
           YUZEY_RADYASYON_ISI_KAYBI,
           BASINCLI_KUM_FILTRESI_BOYUTLANDIRMA,
           TEMIZ_SU_DEBISI,
@@ -4405,6 +4434,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           TRAFO_YUKLENME_ORANI,
           KABLO_KISA_DEVRE_TERMIK_KONTROLU,
           KORUMA_CIHAZI_AZAMI_KABLO_BOYU,
+          KONDANSATOR_KABLO_SALTER_AKIMI,
           GERILIM_DUSUMUNDEN_AZAMI_KABLO_BOYU,
           PARALEL_KABLO_SAYISI_AKIM_PAYLASIMI,
           HATA_CEVRIM_EMPEDANSI_KONTROLU,
@@ -4539,6 +4569,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           KAZIK_TASIMA_KAPASITESI,
           SONSUZ_SEV_STABILITESI,
           ZEMIN_SIVILASMA_GUVENLIK_SAYISI,
+          KOLON_BRESLER_BIAKSIYEL_YUK,
           KAZI_DUSEY_SEV_KRITIK_YUKSEKLIK,
           SPT_DUZELTMESI_BAGIL_SIKILIK,
           KIRIS_SEHIM_KONTROLU,
@@ -4598,6 +4629,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           FOSSEPTIK_HACMI,
           SICAK_SU_GELME_SURESI,
           CATLAK_YONTEMI_INFILTRASYON,
+          EV_KONUT_HAVALANDIRMA_ASHRAE622,
           EV_GECE_PANJUR_ISI_TASARRUFU,
           EV_GUNES_SU_ISITMA_TASARRUFU,
           EV_KADEMELI_ELEKTRIK_TARIFESI_FATURA,

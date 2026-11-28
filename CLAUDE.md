@@ -1959,6 +1959,15 @@ Süreç: oturum scratchpad'inde `reg.py` (spec JSON → sayfa/index/katalog), `c
 
 **Toplam: 613 modül, core-calc 1386 test, hepsi yeşil; core-calc ve web tsc temiz.**
 
+### 5eg. Gömülü boru ısı kaybı/Bresler biaksiyel kolon/kondansatör kolu akımı/konut havalandırma: 4 modül daha
+
+- **Gömülü Boru Isı Kaybı** — Mekanik/Isıtma-Soğutma. Şekil faktörü q' = 2πk·ΔT/ln(4z/D), z ≥ D (Zod refine).
+- **Çift Eksenli Eğilmeli Kolon Kapasitesi (Bresler)** — İnşaat. 1/Pn = 1/Pnx + 1/Pny − 1/P0; Pn < 0,1P0 geçerlilik uyarısı, tutarsız girdi uygunsuz.
+- **Kondansatör Kolu Kablo/Şalter Tasarım Akımı** — Elektrik. In = Qc/(√3U), × 1,43 (1,3 × 1,1; çarpan girdi).
+- **Konut Genel Havalandırma Debisi (ASHRAE 62.2)** — Ev. 0,15A + 3,5(Nyatak+1) L/s, infiltrasyon kredisi; sürüm teyit notlu.
+
+**Toplam: 617 modül, core-calc 1395 test, hepsi yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)

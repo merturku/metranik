@@ -1869,3 +1869,11 @@ export { gerilimDusumundenAzamiKabloBoyu } from "./modules/gerilim-dusumunden-az
 export type { GerilimDusumundenAzamiKabloBoyuInput, GerilimDusumundenAzamiKabloBoyuOutput } from "./modules/gerilim-dusumunden-azami-kablo-boyu";
 export { evGecePanjurIsiTasarrufu } from "./modules/ev-gece-panjur-isi-tasarrufu";
 export type { EvGecePanjurIsiTasarrufuInput, EvGecePanjurIsiTasarrufuOutput } from "./modules/ev-gece-panjur-isi-tasarrufu";
+export { gomuluBoruIsiKaybi } from "./modules/gomulu-boru-isi-kaybi";
+export type { GomuluBoruIsiKaybiInput, GomuluBoruIsiKaybiOutput } from "./modules/gomulu-boru-isi-kaybi";
+export { kolonBreslerBiaksiyelYuk } from "./modules/kolon-bresler-biaksiyel-yuk";
+export type { KolonBreslerBiaksiyelYukInput, KolonBreslerBiaksiyelYukOutput } from "./modules/kolon-bresler-biaksiyel-yuk";
+export { kondansatorKabloSalterAkimi } from "./modules/kondansator-kablo-salter-akimi";
+export type { KondansatorKabloSalterAkimiInput, KondansatorKabloSalterAkimiOutput } from "./modules/kondansator-kablo-salter-akimi";
+export { evKonutHavalandirmaAshrae622 } from "./modules/ev-konut-havalandirma-ashrae622";
+export type { EvKonutHavalandirmaAshrae622Input, EvKonutHavalandirmaAshrae622Output } from "./modules/ev-konut-havalandirma-ashrae622";
