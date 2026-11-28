@@ -1853,3 +1853,11 @@ export { boruKalanOmurKorozyonHizi } from "./modules/boru-kalan-omur-korozyon-hi
 export type { BoruKalanOmurKorozyonHiziInput, BoruKalanOmurKorozyonHiziOutput } from "./modules/boru-kalan-omur-korozyon-hizi";
 export { evKademeliElektrikTarifesiFatura } from "./modules/ev-kademeli-elektrik-tarifesi-fatura";
 export type { EvKademeliElektrikTarifesiFaturaInput, EvKademeliElektrikTarifesiFaturaOutput } from "./modules/ev-kademeli-elektrik-tarifesi-fatura";
+export { sptDuzeltmesiBagilSikilik } from "./modules/spt-duzeltmesi-bagil-sikilik";
+export type { SptDuzeltmesiBagilSikilikInput, SptDuzeltmesiBagilSikilikOutput } from "./modules/spt-duzeltmesi-bagil-sikilik";
+export { basincliKumFiltresiBoyutlandirma } from "./modules/basincli-kum-filtresi-boyutlandirma";
+export type { BasincliKumFiltresiBoyutlandirmaInput, BasincliKumFiltresiBoyutlandirmaOutput } from "./modules/basincli-kum-filtresi-boyutlandirma";
+export { paralelKabloSayisiAkimPaylasimi } from "./modules/paralel-kablo-sayisi-akim-paylasimi";
+export type { ParalelKabloSayisiAkimPaylasimiInput, ParalelKabloSayisiAkimPaylasimiOutput } from "./modules/paralel-kablo-sayisi-akim-paylasimi";
+export { evGunesSuIsitmaTasarrufu } from "./modules/ev-gunes-su-isitma-tasarrufu";
+export type { EvGunesSuIsitmaTasarrufuInput, EvGunesSuIsitmaTasarrufuOutput } from "./modules/ev-gunes-su-isitma-tasarrufu";

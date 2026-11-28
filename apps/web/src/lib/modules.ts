@@ -3926,6 +3926,34 @@ const EV_KADEMELI_ELEKTRIK_TARIFESI_FATURA: ModuleEntry = {
   standard: "Tarife hesabı",
 };
 
+const SPT_DUZELTMESI_BAGIL_SIKILIK: ModuleEntry = {
+  id: "spt-duzeltmesi-bagil-sikilik",
+  title: "SPT Düzeltmeleri (N60, (N1)60) ve Bağıl Sıkılık",
+  href: "/spt-duzeltmesi-bagil-sikilik",
+  standard: "Skempton (1986); Liao & Whitman (1986)",
+};
+
+const BASINCLI_KUM_FILTRESI_BOYUTLANDIRMA: ModuleEntry = {
+  id: "basincli-kum-filtresi-boyutlandirma",
+  title: "Basınçlı Kum Filtresi Boyutlandırma",
+  href: "/basincli-kum-filtresi-boyutlandirma",
+  standard: "Su arıtma pratiği",
+};
+
+const PARALEL_KABLO_SAYISI_AKIM_PAYLASIMI: ModuleEntry = {
+  id: "paralel-kablo-sayisi-akim-paylasimi",
+  title: "Paralel Kablo Sayısı ve Akım Paylaşımı",
+  href: "/paralel-kablo-sayisi-akim-paylasimi",
+  standard: "IEC 60364-5-52 §523.7",
+};
+
+const EV_GUNES_SU_ISITMA_TASARRUFU: ModuleEntry = {
+  id: "ev-gunes-su-isitma-tasarrufu",
+  title: "Güneşli Sıcak Su Sistemi Güneş Payı ve Tasarruf",
+  href: "/ev-gunes-su-isitma-tasarrufu",
+  standard: "Enerji dengesi",
+};
+
 export const MODUL_GRUPLARI: ModuleGroup[] = [
   {
     label: "Mekanik Tesisat",
@@ -4041,6 +4069,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           YAGMUR_SUYU_DEBISI,
           ATIK_SU_DEBISI,
           SICAK_SU_SIRKULASYON_DEBISI,
+          BASINCLI_KUM_FILTRESI_BOYUTLANDIRMA,
           TEMIZ_SU_DEBISI,
           BORU_ISI_KAYBI_IZOLASYON,
           BORU_ICI_TASINIM_KATSAYISI,
@@ -4347,6 +4376,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           TRAFO_YUKLENME_ORANI,
           KABLO_KISA_DEVRE_TERMIK_KONTROLU,
           KORUMA_CIHAZI_AZAMI_KABLO_BOYU,
+          PARALEL_KABLO_SAYISI_AKIM_PAYLASIMI,
           HATA_CEVRIM_EMPEDANSI_KONTROLU,
           GERILIM_DENGESIZLIGI_KONTROLU,
           MOTOR_SARGI_SICAKLIGI_DIRENC_YONTEMI,
@@ -4479,6 +4509,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           KAZIK_TASIMA_KAPASITESI,
           SONSUZ_SEV_STABILITESI,
           ZEMIN_SIVILASMA_GUVENLIK_SAYISI,
+          SPT_DUZELTMESI_BAGIL_SIKILIK,
           KIRIS_SEHIM_KONTROLU,
           CATLAK_GENISLIGI_KONTROLU,
           ISTINAT_DUVARI_AKTIF_TOPRAK_BASINCI,
@@ -4536,6 +4567,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           FOSSEPTIK_HACMI,
           SICAK_SU_GELME_SURESI,
           CATLAK_YONTEMI_INFILTRASYON,
+          EV_GUNES_SU_ISITMA_TASARRUFU,
           EV_KADEMELI_ELEKTRIK_TARIFESI_FATURA,
           EV_ISI_POMPALI_SU_ISITICI_TASARRUFU,
           EV_YUKSEK_YATAK_TOPRAK_HACMI,

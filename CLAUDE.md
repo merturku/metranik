@@ -1939,6 +1939,15 @@ Not: iCloud, esbuild ikilisini "esbuild 2" olarak yeniden adlandırmıştı (vit
 
 **Toplam: 605 modül, core-calc 1366 test, hepsi yeşil; core-calc ve web tsc temiz.**
 
+### 5ee. SPT düzeltmeleri/kum filtresi/paralel kablo/güneşli su ısıtma: 4 modül daha
+
+- **SPT Düzeltmeleri ve Bağıl Sıkılık** — İnşaat. N60, CN = min(1,7; √(Pa/σ'v)), (N1)60, Dr ≈ 100√((N1)60/60); sıvılaşma modülünün girdisini üretir.
+- **Basınçlı Kum Filtresi Boyutlandırma** — Mekanik/Sıhhi. A = Q/v, çap, bir filtre geri yıkamadayken kalan filtre hızı (verdict'li).
+- **Paralel Kablo Sayısı ve Akım Paylaşımı** — Elektrik. n = ⌈Ib/(Iz·k)⌉ (kayan nokta tam sınır testi), n > 4 sınırda.
+- **Güneşli Sıcak Su Sistemi Güneş Payı** — Ev. Qsol = A·H·η·(1 − kayıp), pay ≤ 1, yakıt tasarrufu ve geri ödeme.
+
+**Toplam: 609 modül, core-calc 1376 test, hepsi yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)
