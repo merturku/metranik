@@ -1948,6 +1948,17 @@ Not: iCloud, esbuild ikilisini "esbuild 2" olarak yeniden adlandırmıştı (vit
 
 **Toplam: 609 modül, core-calc 1376 test, hepsi yeşil; core-calc ve web tsc temiz.**
 
+### 5ef. Yüzey ışınımı/dik kazı yüksekliği/azami kablo boyu/gece panjuru: 4 modül daha
+
+- **Yüzeyden Işınım ve Taşınımla Isı Kaybı** — Mekanik/Isıtma-Soğutma. Stefan-Boltzmann Q = εσA(Ts⁴ − Tç⁴); testte h_rad·A·ΔT = Q_rad özdeşliği.
+- **Desteksiz Dik Kazı Kritik Yüksekliği** — İnşaat. Hc = (4c/γ)tan(45° + φ/2), çekme çatlağı derinliği, verdict'li.
+- **Gerilim Düşümünden Azami Kablo Boyu** — Elektrik. Gerilim düşümü kontrolünün ters yönü; testte ileri hesap tam %3 verir. Faz sayısı `z.union([z.literal(1), z.literal(3)])` (refine tip daraltmıyor).
+- **Gece Panjur/Perde Isı Tasarrufu** — Ev. U' = 1/(1/U + ΔR), derece-gün tabanlı tasarruf ve geri ödeme.
+
+Süreç: oturum scratchpad'inde `reg.py` (spec JSON → sayfa/index/katalog), `check.sh` (tsc boşsa + test), `commit.sh` (repoda değil).
+
+**Toplam: 613 modül, core-calc 1386 test, hepsi yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)

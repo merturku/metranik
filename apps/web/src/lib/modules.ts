@@ -3954,6 +3954,34 @@ const EV_GUNES_SU_ISITMA_TASARRUFU: ModuleEntry = {
   standard: "Enerji dengesi",
 };
 
+const YUZEY_RADYASYON_ISI_KAYBI: ModuleEntry = {
+  id: "yuzey-radyasyon-isi-kaybi",
+  title: "Yüzeyden Işınım (Radyasyon) ve Taşınımla Isı Kaybı",
+  href: "/yuzey-radyasyon-isi-kaybi",
+  standard: "Stefan-Boltzmann yasası",
+};
+
+const KAZI_DUSEY_SEV_KRITIK_YUKSEKLIK: ModuleEntry = {
+  id: "kazi-dusey-sev-kritik-yukseklik",
+  title: "Desteksiz Dik Kazı Kritik Yüksekliği",
+  href: "/kazi-dusey-sev-kritik-yukseklik",
+  standard: "Terzaghi / Rankine",
+};
+
+const GERILIM_DUSUMUNDEN_AZAMI_KABLO_BOYU: ModuleEntry = {
+  id: "gerilim-dusumunden-azami-kablo-boyu",
+  title: "Gerilim Düşümünden Azami Kablo Boyu",
+  href: "/gerilim-dusumunden-azami-kablo-boyu",
+  standard: "IEC 60364-5-52 Ek G",
+};
+
+const EV_GECE_PANJUR_ISI_TASARRUFU: ModuleEntry = {
+  id: "ev-gece-panjur-isi-tasarrufu",
+  title: "Gece Panjur/Perde ile Pencere Isı Kaybı Tasarrufu",
+  href: "/ev-gece-panjur-isi-tasarrufu",
+  standard: "TS 825 / TS EN ISO 6946",
+};
+
 export const MODUL_GRUPLARI: ModuleGroup[] = [
   {
     label: "Mekanik Tesisat",
@@ -4069,6 +4097,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           YAGMUR_SUYU_DEBISI,
           ATIK_SU_DEBISI,
           SICAK_SU_SIRKULASYON_DEBISI,
+          YUZEY_RADYASYON_ISI_KAYBI,
           BASINCLI_KUM_FILTRESI_BOYUTLANDIRMA,
           TEMIZ_SU_DEBISI,
           BORU_ISI_KAYBI_IZOLASYON,
@@ -4376,6 +4405,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           TRAFO_YUKLENME_ORANI,
           KABLO_KISA_DEVRE_TERMIK_KONTROLU,
           KORUMA_CIHAZI_AZAMI_KABLO_BOYU,
+          GERILIM_DUSUMUNDEN_AZAMI_KABLO_BOYU,
           PARALEL_KABLO_SAYISI_AKIM_PAYLASIMI,
           HATA_CEVRIM_EMPEDANSI_KONTROLU,
           GERILIM_DENGESIZLIGI_KONTROLU,
@@ -4509,6 +4539,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           KAZIK_TASIMA_KAPASITESI,
           SONSUZ_SEV_STABILITESI,
           ZEMIN_SIVILASMA_GUVENLIK_SAYISI,
+          KAZI_DUSEY_SEV_KRITIK_YUKSEKLIK,
           SPT_DUZELTMESI_BAGIL_SIKILIK,
           KIRIS_SEHIM_KONTROLU,
           CATLAK_GENISLIGI_KONTROLU,
@@ -4567,6 +4598,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           FOSSEPTIK_HACMI,
           SICAK_SU_GELME_SURESI,
           CATLAK_YONTEMI_INFILTRASYON,
+          EV_GECE_PANJUR_ISI_TASARRUFU,
           EV_GUNES_SU_ISITMA_TASARRUFU,
           EV_KADEMELI_ELEKTRIK_TARIFESI_FATURA,
           EV_ISI_POMPALI_SU_ISITICI_TASARRUFU,

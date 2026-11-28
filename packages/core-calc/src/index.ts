@@ -1861,3 +1861,11 @@ export { paralelKabloSayisiAkimPaylasimi } from "./modules/paralel-kablo-sayisi-
 export type { ParalelKabloSayisiAkimPaylasimiInput, ParalelKabloSayisiAkimPaylasimiOutput } from "./modules/paralel-kablo-sayisi-akim-paylasimi";
 export { evGunesSuIsitmaTasarrufu } from "./modules/ev-gunes-su-isitma-tasarrufu";
 export type { EvGunesSuIsitmaTasarrufuInput, EvGunesSuIsitmaTasarrufuOutput } from "./modules/ev-gunes-su-isitma-tasarrufu";
+export { yuzeyRadyasyonIsiKaybi } from "./modules/yuzey-radyasyon-isi-kaybi";
+export type { YuzeyRadyasyonIsiKaybiInput, YuzeyRadyasyonIsiKaybiOutput } from "./modules/yuzey-radyasyon-isi-kaybi";
+export { kaziDuseySevKritikYukseklik } from "./modules/kazi-dusey-sev-kritik-yukseklik";
+export type { KaziDuseySevKritikYukseklikInput, KaziDuseySevKritikYukseklikOutput } from "./modules/kazi-dusey-sev-kritik-yukseklik";
+export { gerilimDusumundenAzamiKabloBoyu } from "./modules/gerilim-dusumunden-azami-kablo-boyu";
+export type { GerilimDusumundenAzamiKabloBoyuInput, GerilimDusumundenAzamiKabloBoyuOutput } from "./modules/gerilim-dusumunden-azami-kablo-boyu";
+export { evGecePanjurIsiTasarrufu } from "./modules/ev-gece-panjur-isi-tasarrufu";
+export type { EvGecePanjurIsiTasarrufuInput, EvGecePanjurIsiTasarrufuOutput } from "./modules/ev-gece-panjur-isi-tasarrufu";
