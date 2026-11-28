@@ -4066,6 +4066,34 @@ const EV_HAVUZ_ORTUSU_TASARRUFU: ModuleEntry = {
   standard: "Enerji dengesi; ASHRAE Natatoriums",
 };
 
+const DOGALGAZ_BACA_GAZI_CIY_NOKTASI: ModuleEntry = {
+  id: "dogalgaz-baca-gazi-ciy-noktasi",
+  title: "Doğalgaz Baca Gazı Çiy Noktası",
+  href: "/dogalgaz-baca-gazi-ciy-noktasi",
+  standard: "Stokiyometrik yanma; Magnus",
+};
+
+const PV_SEBEKE_GERILIM_YUKSELMESI: ModuleEntry = {
+  id: "pv-sebeke-gerilim-yukselmesi",
+  title: "GES Bağlantı Noktası Gerilim Yükselmesi",
+  href: "/pv-sebeke-gerilim-yukselmesi",
+  standard: "Yaklaşık gerilim farkı formülü",
+};
+
+const BETON_SU_BUHARLASMA_HIZI_MENZEL: ModuleEntry = {
+  id: "beton-su-buharlasma-hizi-menzel",
+  title: "Taze Beton Yüzey Su Buharlaşma Hızı",
+  href: "/beton-su-buharlasma-hizi-menzel",
+  standard: "ACI 305R (Menzel)",
+};
+
+const EV_GUN_UZUNLUGU_GUNES_SURESI: ModuleEntry = {
+  id: "ev-gun-uzunlugu-gunes-suresi",
+  title: "Gün Uzunluğu ve Güneş Doğuş/Batış Saati",
+  href: "/ev-gun-uzunlugu-gunes-suresi",
+  standard: "Güneş geometrisi (Duffie & Beckman)",
+};
+
 export const MODUL_GRUPLARI: ModuleGroup[] = [
   {
     label: "Mekanik Tesisat",
@@ -4314,6 +4342,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
         modules: [
           BACA_GAZI_DEBISI_CAPI,
           WOBBE_INDEKSI_YAKIT_DEGISIMI,
+          DOGALGAZ_BACA_GAZI_CIY_NOKTASI,
           DOGALGAZ_TUKETIM_SAYAC_SECIMI,
           DOGALGAZ_BORU_BASINC_KAYBI,
         ],
@@ -4492,6 +4521,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           TRAFO_YUKLENME_ORANI,
           KABLO_KISA_DEVRE_TERMIK_KONTROLU,
           KORUMA_CIHAZI_AZAMI_KABLO_BOYU,
+          PV_SEBEKE_GERILIM_YUKSELMESI,
           MOTOR_TERMIK_ROLE_AYARI,
           JENERATOR_MOTOR_KALKIS_GERILIM_COKMESI,
           KONDANSATOR_KABLO_SALTER_AKIMI,
@@ -4629,6 +4659,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           KAZIK_TASIMA_KAPASITESI,
           SONSUZ_SEV_STABILITESI,
           ZEMIN_SIVILASMA_GUVENLIK_SAYISI,
+          BETON_SU_BUHARLASMA_HIZI_MENZEL,
           BETON_KAROT_DAYANIM_DEGERLENDIRMESI,
           MAKINE_TEMELI_DOGAL_FREKANS,
           KOLON_BRESLER_BIAKSIYEL_YUK,
@@ -4691,6 +4722,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           FOSSEPTIK_HACMI,
           SICAK_SU_GELME_SURESI,
           CATLAK_YONTEMI_INFILTRASYON,
+          EV_GUN_UZUNLUGU_GUNES_SURESI,
           EV_HAVUZ_ORTUSU_TASARRUFU,
           EV_CATI_ARASI_HAVALANDIRMA_ALANI,
           EV_KONUT_HAVALANDIRMA_ASHRAE622,

@@ -1986,6 +1986,15 @@ Süreç: oturum scratchpad'inde `reg.py` (spec JSON → sayfa/index/katalog), `c
 
 **Toplam: 625 modül, core-calc 1415 test, hepsi yeşil; core-calc ve web tsc temiz.**
 
+### 5ej. Baca gazı çiy noktası/GES gerilim yükselmesi/beton buharlaşma hızı/gün uzunluğu: 4 modül daha
+
+- **Doğalgaz Baca Gazı Çiy Noktası** — Mekanik/Doğalgaz. Yaş gaz = 1 + 9,524λ, x_H2O = 2/yaş gaz, Magnus ters bağıntısı; λ = 1'de ≈ 59 °C, dönüş suyu çiy noktasının altındaysa yoğuşma. Testte Magnus ileri bağıntısıyla pw geri doğrulanır.
+- **GES Bağlantı Noktası Gerilim Yükselmesi** — Elektrik. ΔU = (P·R + Q·X)/U, endüktif davranışta Q = −P·tanφ; verdict izin verilen % ile (izin değeri şebeke işletmecisinden teyit notlu).
+- **Taze Beton Yüzey Su Buharlaşma Hızı** — İnşaat. Menzel/ACI 305R: E = 5[(Tc+18)^2,5 − r(Ta+18)^2,5](V+4)·10⁻⁶; ≥ 1,0 uygunsuz, 0,5–1,0 sınırda.
+- **Gün Uzunluğu ve Güneş Doğuş/Batış Saati** — Ev. cos ωs = −tanφ·tanδ (Cooper δ); 41°/21 Haziran ≈ 14,95 saat, ekvatorda 12 saat, kutup 0/24, ±enlem simetrisi testle doğrulanır.
+
+**Toplam: 629 modül, core-calc 1424 test, hepsi yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)
