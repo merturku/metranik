@@ -4010,6 +4010,34 @@ const EV_KONUT_HAVALANDIRMA_ASHRAE622: ModuleEntry = {
   standard: "ASHRAE 62.2-2016",
 };
 
+const KAZAN_KISA_CEVRIM_MINIMUM_SU_HACMI: ModuleEntry = {
+  id: "kazan-kisa-cevrim-minimum-su-hacmi",
+  title: "Kazan Kısa Çevrim Önleme: Minimum Sistem Su Hacmi",
+  href: "/kazan-kisa-cevrim-minimum-su-hacmi",
+  standard: "Enerji dengesi; EN 12828",
+};
+
+const MAKINE_TEMELI_DOGAL_FREKANS: ModuleEntry = {
+  id: "makine-temeli-dogal-frekans",
+  title: "Makine Temeli Doğal Frekansı ve Rezonans Kontrolü",
+  href: "/makine-temeli-dogal-frekans",
+  standard: "Richart-Hall-Woods; Gazetas",
+};
+
+const JENERATOR_MOTOR_KALKIS_GERILIM_COKMESI: ModuleEntry = {
+  id: "jenerator-motor-kalkis-gerilim-cokmesi",
+  title: "Jeneratörle Motor Kalkışında Gerilim Çökmesi",
+  href: "/jenerator-motor-kalkis-gerilim-cokmesi",
+  standard: "Empedans bölücü modeli; ISO 8528-5",
+};
+
+const EV_CATI_ARASI_HAVALANDIRMA_ALANI: ModuleEntry = {
+  id: "ev-cati-arasi-havalandirma-alani",
+  title: "Çatı Arası Havalandırma Açıklığı",
+  href: "/ev-cati-arasi-havalandirma-alani",
+  standard: "IRC R806.2",
+};
+
 export const MODUL_GRUPLARI: ModuleGroup[] = [
   {
     label: "Mekanik Tesisat",
@@ -4125,6 +4153,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           YAGMUR_SUYU_DEBISI,
           ATIK_SU_DEBISI,
           SICAK_SU_SIRKULASYON_DEBISI,
+          KAZAN_KISA_CEVRIM_MINIMUM_SU_HACMI,
           GOMULU_BORU_ISI_KAYBI,
           YUZEY_RADYASYON_ISI_KAYBI,
           BASINCLI_KUM_FILTRESI_BOYUTLANDIRMA,
@@ -4434,6 +4463,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           TRAFO_YUKLENME_ORANI,
           KABLO_KISA_DEVRE_TERMIK_KONTROLU,
           KORUMA_CIHAZI_AZAMI_KABLO_BOYU,
+          JENERATOR_MOTOR_KALKIS_GERILIM_COKMESI,
           KONDANSATOR_KABLO_SALTER_AKIMI,
           GERILIM_DUSUMUNDEN_AZAMI_KABLO_BOYU,
           PARALEL_KABLO_SAYISI_AKIM_PAYLASIMI,
@@ -4569,6 +4599,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           KAZIK_TASIMA_KAPASITESI,
           SONSUZ_SEV_STABILITESI,
           ZEMIN_SIVILASMA_GUVENLIK_SAYISI,
+          MAKINE_TEMELI_DOGAL_FREKANS,
           KOLON_BRESLER_BIAKSIYEL_YUK,
           KAZI_DUSEY_SEV_KRITIK_YUKSEKLIK,
           SPT_DUZELTMESI_BAGIL_SIKILIK,
@@ -4629,6 +4660,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           FOSSEPTIK_HACMI,
           SICAK_SU_GELME_SURESI,
           CATLAK_YONTEMI_INFILTRASYON,
+          EV_CATI_ARASI_HAVALANDIRMA_ALANI,
           EV_KONUT_HAVALANDIRMA_ASHRAE622,
           EV_GECE_PANJUR_ISI_TASARRUFU,
           EV_GUNES_SU_ISITMA_TASARRUFU,

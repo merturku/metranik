@@ -1968,6 +1968,15 @@ Süreç: oturum scratchpad'inde `reg.py` (spec JSON → sayfa/index/katalog), `c
 
 **Toplam: 617 modül, core-calc 1395 test, hepsi yeşil; core-calc ve web tsc temiz.**
 
+### 5eh. Kazan kısa çevrim hacmi/makine temeli frekansı/jeneratör motor kalkışı/çatı arası havalandırma: 4 modül daha
+
+- **Kazan Kısa Çevrim Önleme: Minimum Sistem Su Hacmi** — Mekanik/Isıtma-Soğutma. V = (Qmin − Qyük)·t_on/(ρ·cp·ΔT); verdict mevcut hacme göre.
+- **Makine Temeli Doğal Frekansı** — İnşaat. Kz = 4Gr0/(1 − ν), fn = √(Kz/m)/2π; frekans oranı 0,7–1,3 rezonans (pratik eşik).
+- **Jeneratörle Motor Kalkışında Gerilim Çökmesi** — Elektrik. çökme = x''d·Sst/(Sg + x''d·Sst); testte empedans bölücü çapraz kontrol.
+- **Çatı Arası Havalandırma Açıklığı** — Ev. Anet = A/150 (veya /300), brüt alan ve ızgara adedi; IRC R806.2, teyit notlu.
+
+**Toplam: 621 modül, core-calc 1406 test, hepsi yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)
