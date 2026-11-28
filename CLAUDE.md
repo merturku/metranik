@@ -1930,6 +1930,15 @@ Not: iCloud, esbuild ikilisini "esbuild 2" olarak yeniden adlandırmıştı (vit
 
 **Toplam: 601 modül, core-calc 1355 test, hepsi yeşil; core-calc ve web tsc temiz.**
 
+### 5ed. Skempton drenajsız taşıma gücü/kablo I²t kontrolü/boru kalan ömrü/kademeli tarife: 4 modül daha
+
+- **Kohezyonlu Zeminde Drenajsız Temel Taşıma Gücü (Skempton)** — İnşaat. Nc = 5(1+0,2B/L)(1+0,2D/B), D/B > 2,5'te 7,5(1+0,2B/L); D/B = 2,5'te süreklilik testle doğrulanır. Meyerhof (c-φ) modülünün killi zemin kısa vadeli tamamlayıcısı.
+- **Kablo Koruma Kontrolü (Geçirgen Enerji I²t)** — Elektrik. I²t ≤ k²S² (IEC 60364-4-43 §434.5.2); k kullanıcı girdisi; minimum kesitte oran 1 testi.
+- **Boru Korozyon Hızı ve Kalan Ömür** — Mekanik/Test & Kontrol. API 570: CR, RL = marj/CR, muayene aralığı ≤ min(RL/2; 10 yıl); marj ≤ 0 → 0 + uygunsuz, CR = 0 → `null`.
+- **Kademeli Elektrik Tarifesi Faturası** — Ev. İki kademe, vergi, ortalama ve marjinal fiyat; fiyatlar kullanıcı girdisi.
+
+**Toplam: 605 modül, core-calc 1366 test, hepsi yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)

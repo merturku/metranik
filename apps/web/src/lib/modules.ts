@@ -3898,6 +3898,34 @@ const EV_ISI_POMPALI_SU_ISITICI_TASARRUFU: ModuleEntry = {
   standard: "Enerji dengesi (standart yok)",
 };
 
+const TEMEL_TASIMA_SKEMPTON_DRENAJSIZ: ModuleEntry = {
+  id: "temel-tasima-skempton-drenajsiz",
+  title: "Kohezyonlu Zeminde Drenajsız Temel Taşıma Gücü (Skempton)",
+  href: "/temel-tasima-skempton-drenajsiz",
+  standard: "Skempton (1951), φ = 0",
+};
+
+const KABLO_GECIRGEN_ENERJI_KORUMA_KONTROLU: ModuleEntry = {
+  id: "kablo-gecirgen-enerji-koruma-kontrolu",
+  title: "Kablo Koruma Kontrolü (Geçirgen Enerji I²t)",
+  href: "/kablo-gecirgen-enerji-koruma-kontrolu",
+  standard: "IEC 60364-4-43 §434.5.2",
+};
+
+const BORU_KALAN_OMUR_KOROZYON_HIZI: ModuleEntry = {
+  id: "boru-kalan-omur-korozyon-hizi",
+  title: "Boru Korozyon Hızı ve Kalan Ömür",
+  href: "/boru-kalan-omur-korozyon-hizi",
+  standard: "API 570 §7.1",
+};
+
+const EV_KADEMELI_ELEKTRIK_TARIFESI_FATURA: ModuleEntry = {
+  id: "ev-kademeli-elektrik-tarifesi-fatura",
+  title: "Kademeli Elektrik Tarifesi Faturası",
+  href: "/ev-kademeli-elektrik-tarifesi-fatura",
+  standard: "Tarife hesabı",
+};
+
 export const MODUL_GRUPLARI: ModuleGroup[] = [
   {
     label: "Mekanik Tesisat",
@@ -4169,6 +4197,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
         modules: [
           SOGUTUCU_HAT_HIZI_KONTROLU,
           POMPA_SAHA_VERIM_TESTI,
+          BORU_KALAN_OMUR_KOROZYON_HIZI,
           TAZE_HAVA_ORANI_SICAKLIKTAN,
           KANAL_HIZ_AGI_ORTALAMA_DEBI,
           POMPA_MANOMETRIK_YUKSEKLIK_OLCUMU,
@@ -4228,6 +4257,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           KESICI_NOMINAL_AKIM_SECIMI,
           COK_YUKLU_HAT_GERILIM_DUSUMU,
           REAKTIF_ENERJI_ORANI_KONTROLU,
+          KABLO_GECIRGEN_ENERJI_KORUMA_KONTROLU,
           RCD_KACAK_AKIM_SECIMI,
           KABLO_STANDART_KESIT_SECIMI,
           MOTOR_KALKIS_TORKU_GERILIM_DUSUSU,
@@ -4356,6 +4386,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           DIKDORTGEN_SAVAK_DEBISI,
           BETON_HEDEF_ORTALAMA_DAYANIM,
           TRAPEZ_KANAL_MANNING_NORMAL_DERINLIK,
+          TEMEL_TASIMA_SKEMPTON_DRENAJSIZ,
           HIDROLIK_SICRAMA_DIKDORTGEN_KANAL,
           KIRIS_KESME_GERILMESI_JOURAWSKI,
           BILESIK_EGILME_GERILMESI_DIKDORTGEN,
@@ -4505,6 +4536,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           FOSSEPTIK_HACMI,
           SICAK_SU_GELME_SURESI,
           CATLAK_YONTEMI_INFILTRASYON,
+          EV_KADEMELI_ELEKTRIK_TARIFESI_FATURA,
           EV_ISI_POMPALI_SU_ISITICI_TASARRUFU,
           EV_YUKSEK_YATAK_TOPRAK_HACMI,
           EV_ISI_DEPOLAMA_KAPASITESI,
