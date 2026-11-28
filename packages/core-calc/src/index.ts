@@ -1885,3 +1885,11 @@ export { jeneratorMotorKalkisGerilimCokmesi } from "./modules/jenerator-motor-ka
 export type { JeneratorMotorKalkisGerilimCokmesiInput, JeneratorMotorKalkisGerilimCokmesiOutput } from "./modules/jenerator-motor-kalkis-gerilim-cokmesi";
 export { evCatiArasiHavalandirmaAlani } from "./modules/ev-cati-arasi-havalandirma-alani";
 export type { EvCatiArasiHavalandirmaAlaniInput, EvCatiArasiHavalandirmaAlaniOutput } from "./modules/ev-cati-arasi-havalandirma-alani";
+export { glikolKarisimOraniDonmaKorumasi } from "./modules/glikol-karisim-orani-donma-korumasi";
+export type { GlikolKarisimOraniDonmaKorumasiInput, GlikolKarisimOraniDonmaKorumasiOutput } from "./modules/glikol-karisim-orani-donma-korumasi";
+export { motorTermikRoleAyari } from "./modules/motor-termik-role-ayari";
+export type { MotorTermikRoleAyariInput, MotorTermikRoleAyariOutput } from "./modules/motor-termik-role-ayari";
+export { betonKarotDayanimDegerlendirmesi } from "./modules/beton-karot-dayanim-degerlendirmesi";
+export type { BetonKarotDayanimDegerlendirmesiInput, BetonKarotDayanimDegerlendirmesiOutput } from "./modules/beton-karot-dayanim-degerlendirmesi";
+export { evHavuzOrtusuTasarrufu } from "./modules/ev-havuz-ortusu-tasarrufu";
+export type { EvHavuzOrtusuTasarrufuInput, EvHavuzOrtusuTasarrufuOutput } from "./modules/ev-havuz-ortusu-tasarrufu";

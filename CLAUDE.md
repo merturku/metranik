@@ -1977,6 +1977,15 @@ Süreç: oturum scratchpad'inde `reg.py` (spec JSON → sayfa/index/katalog), `c
 
 **Toplam: 621 modül, core-calc 1406 test, hepsi yeşil; core-calc ve web tsc temiz.**
 
+### 5ei. Glikol karışımı/motor termik röle ayarı/karot dayanımı/havuz örtüsü: 4 modül daha
+
+- **Glikol Karışım Oranı (Donma Koruması)** — Mekanik/Isıtma-Soğutma. Etilen glikol donma noktası tablosunun (0–50 %) doğrusal enterpolasyonu, gereken glikol hacmi; > %40 sınırda, %50 üstü `null` + uygunsuz. Tablo değerleri "teyit edin" notlu.
+- **Motor Termik Röle Ayar Akımı** — Elektrik. In = P/(√3Uηcosφ), doğrudan Ir = k·In, yıldız-üçgende k·In/√3; röle aralığı kontrolü (uç %10 sınırda). IEC 60947-4-1.
+- **Karot ile Yerinde Beton Dayanımı Değerlendirmesi** — İnşaat. TS EN 13791: fck,is = min(fm − k; fmin + 4), k n'ye göre (7/6/5, n ≥ 15'te 1,48·s), kabul fck,is ≥ 0,85·fck; k değerleri teyit notlu.
+- **Havuz Örtüsü Enerji ve Su Tasarrufu** — Ev. E = q·A·h·gün·etkinlik/1000, tasarruf edilen buharlaşma suyu E·3,6/2,43, geri ödeme; q kullanıcı girdisi.
+
+**Toplam: 625 modül, core-calc 1415 test, hepsi yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)

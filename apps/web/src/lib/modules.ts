@@ -4038,6 +4038,34 @@ const EV_CATI_ARASI_HAVALANDIRMA_ALANI: ModuleEntry = {
   standard: "IRC R806.2",
 };
 
+const GLIKOL_KARISIM_ORANI_DONMA_KORUMASI: ModuleEntry = {
+  id: "glikol-karisim-orani-donma-korumasi",
+  title: "Glikol Karışım Oranı (Donma Koruması)",
+  href: "/glikol-karisim-orani-donma-korumasi",
+  standard: "ASHRAE Fundamentals; etilen glikol donma noktaları",
+};
+
+const MOTOR_TERMIK_ROLE_AYARI: ModuleEntry = {
+  id: "motor-termik-role-ayari",
+  title: "Motor Termik Röle Ayar Akımı",
+  href: "/motor-termik-role-ayari",
+  standard: "IEC 60947-4-1",
+};
+
+const BETON_KAROT_DAYANIM_DEGERLENDIRMESI: ModuleEntry = {
+  id: "beton-karot-dayanim-degerlendirmesi",
+  title: "Karot ile Yerinde Beton Dayanımı Değerlendirmesi",
+  href: "/beton-karot-dayanim-degerlendirmesi",
+  standard: "TS EN 13791",
+};
+
+const EV_HAVUZ_ORTUSU_TASARRUFU: ModuleEntry = {
+  id: "ev-havuz-ortusu-tasarrufu",
+  title: "Havuz Örtüsü Enerji ve Su Tasarrufu",
+  href: "/ev-havuz-ortusu-tasarrufu",
+  standard: "Enerji dengesi; ASHRAE Natatoriums",
+};
+
 export const MODUL_GRUPLARI: ModuleGroup[] = [
   {
     label: "Mekanik Tesisat",
@@ -4153,6 +4181,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           YAGMUR_SUYU_DEBISI,
           ATIK_SU_DEBISI,
           SICAK_SU_SIRKULASYON_DEBISI,
+          GLIKOL_KARISIM_ORANI_DONMA_KORUMASI,
           KAZAN_KISA_CEVRIM_MINIMUM_SU_HACMI,
           GOMULU_BORU_ISI_KAYBI,
           YUZEY_RADYASYON_ISI_KAYBI,
@@ -4463,6 +4492,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           TRAFO_YUKLENME_ORANI,
           KABLO_KISA_DEVRE_TERMIK_KONTROLU,
           KORUMA_CIHAZI_AZAMI_KABLO_BOYU,
+          MOTOR_TERMIK_ROLE_AYARI,
           JENERATOR_MOTOR_KALKIS_GERILIM_COKMESI,
           KONDANSATOR_KABLO_SALTER_AKIMI,
           GERILIM_DUSUMUNDEN_AZAMI_KABLO_BOYU,
@@ -4599,6 +4629,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           KAZIK_TASIMA_KAPASITESI,
           SONSUZ_SEV_STABILITESI,
           ZEMIN_SIVILASMA_GUVENLIK_SAYISI,
+          BETON_KAROT_DAYANIM_DEGERLENDIRMESI,
           MAKINE_TEMELI_DOGAL_FREKANS,
           KOLON_BRESLER_BIAKSIYEL_YUK,
           KAZI_DUSEY_SEV_KRITIK_YUKSEKLIK,
@@ -4660,6 +4691,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           FOSSEPTIK_HACMI,
           SICAK_SU_GELME_SURESI,
           CATLAK_YONTEMI_INFILTRASYON,
+          EV_HAVUZ_ORTUSU_TASARRUFU,
           EV_CATI_ARASI_HAVALANDIRMA_ALANI,
           EV_KONUT_HAVALANDIRMA_ASHRAE622,
           EV_GECE_PANJUR_ISI_TASARRUFU,
