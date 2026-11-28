@@ -3870,6 +3870,34 @@ const CATLAK_YONTEMI_INFILTRASYON: ModuleEntry = {
   standard: "ASHRAE Fundamentals Ch. 16 (crack method)",
 };
 
+const HIDROLIK_SICRAMA_DIKDORTGEN_KANAL: ModuleEntry = {
+  id: "hidrolik-sicrama-dikdortgen-kanal",
+  title: "Hidrolik Sıçrama (Dikdörtgen Kanal)",
+  href: "/hidrolik-sicrama-dikdortgen-kanal",
+  standard: "Bélanger denklemi (Chow)",
+};
+
+const RCD_KACAK_AKIM_SECIMI: ModuleEntry = {
+  id: "rcd-kacak-akim-secimi",
+  title: "RCD (Kaçak Akım Rölesi) Anma Akımı Seçimi",
+  href: "/rcd-kacak-akim-secimi",
+  standard: "IEC 60364-4-41 / IEC 61008-1",
+};
+
+const GUNES_KOLLEKTORU_VERIM_EGRISI: ModuleEntry = {
+  id: "gunes-kollektoru-verim-egrisi",
+  title: "Güneş Kollektörü Verim Eğrisi",
+  href: "/gunes-kollektoru-verim-egrisi",
+  standard: "ISO 9806",
+};
+
+const EV_ISI_POMPALI_SU_ISITICI_TASARRUFU: ModuleEntry = {
+  id: "ev-isi-pompali-su-isitici-tasarrufu",
+  title: "Isı Pompalı Su Isıtıcı Tasarrufu (Elektrikli Boylere Göre)",
+  href: "/ev-isi-pompali-su-isitici-tasarrufu",
+  standard: "Enerji dengesi (standart yok)",
+};
+
 export const MODUL_GRUPLARI: ModuleGroup[] = [
   {
     label: "Mekanik Tesisat",
@@ -3921,6 +3949,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           ISI_POMPASI_KOMPRESOR_GUCU,
           RADYATOR_KAPASITE_DUZELTME,
           GUNES_KOLLEKTORU_ALANI,
+          GUNES_KOLLEKTORU_VERIM_EGRISI,
           FCU_SU_DEBISI,
           YERDEN_ISITMA_BORU_UZUNLUGU,
           YERDEN_ISITMA_YUZEY_SICAKLIGI,
@@ -4199,6 +4228,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           KESICI_NOMINAL_AKIM_SECIMI,
           COK_YUKLU_HAT_GERILIM_DUSUMU,
           REAKTIF_ENERJI_ORANI_KONTROLU,
+          RCD_KACAK_AKIM_SECIMI,
           KABLO_STANDART_KESIT_SECIMI,
           MOTOR_KALKIS_TORKU_GERILIM_DUSUSU,
           PARAFUDR_ETKIN_KORUMA_SEVIYESI,
@@ -4326,6 +4356,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           DIKDORTGEN_SAVAK_DEBISI,
           BETON_HEDEF_ORTALAMA_DAYANIM,
           TRAPEZ_KANAL_MANNING_NORMAL_DERINLIK,
+          HIDROLIK_SICRAMA_DIKDORTGEN_KANAL,
           KIRIS_KESME_GERILMESI_JOURAWSKI,
           BILESIK_EGILME_GERILMESI_DIKDORTGEN,
           CELIK_KESIT_PLASTIK_MOMENT,
@@ -4474,6 +4505,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           FOSSEPTIK_HACMI,
           SICAK_SU_GELME_SURESI,
           CATLAK_YONTEMI_INFILTRASYON,
+          EV_ISI_POMPALI_SU_ISITICI_TASARRUFU,
           EV_YUKSEK_YATAK_TOPRAK_HACMI,
           EV_ISI_DEPOLAMA_KAPASITESI,
           EV_LAMINAT_PARKE_MIKTARI,

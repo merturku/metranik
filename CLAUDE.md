@@ -1919,6 +1919,17 @@ Testler el hesabı + sınır kontrolü. **Toplam: 594 modül, core-calc 1335 tes
 - **Üyelik paneli** (`app/(app)/hesabim`, Supabase anahtarları varken; yoksa "Üyelik şu an kapalı"): hesap bilgileri (e-posta, doğrulama, üyelik/son giriş tarihi), cihazdaki veri özeti (kayıt/proje/favori sayısı), "Verilerimi indir (JSON)", mevcut `BulutYedek` bileşeni, parola değiştirme (`updateUser`, ≥ 8 karakter + tekrar), çıkış. Kenar çubuğundaki e-posta artık `/hesabim`'e bağlanır; parola sıfırlama bağlantısı `/hesabim`'e döner (`PASSWORD_RECOVERY` olayında yeni parola alanı vurgulanır). Limit/paket modeli YOK (bkz. §5ce).
 - Doğrulama: web tsc + `pnpm build` temiz, anahtarsız `next start`'ta `/hesabim` 200 ve kapalı mesajı. **Gerçek Supabase ile denenmedi.** Supabase > Auth > URL Configuration > Redirect URLs listesine `<alan-adı>/hesabim` eklenmeli. **Hesabın kalıcı silinmesi yok** (service_role gerektirir; sunucu tarafı rota + KVKK kararı gerekir), panelde bu açıkça belirtildi.
 
+### 5ec. Hidrolik sıçrama/RCD seçimi/kollektör verim eğrisi/pompalı su ısıtıcı: 4 modül daha
+
+- **Hidrolik Sıçrama (Dikdörtgen Kanal)** — İnşaat. Bélanger: y2 = (y1/2)(√(1+8Fr1²) − 1), ΔE = (y2−y1)³/(4y1y2); testte momentum (özgül kuvvet) eşitliği ve E1 − E2 çapraz kontrolü; Fr1 ≤ 1 → `null` + uygunsuz.
+- **RCD Anma Akımı Seçimi** — Elektrik. IΔn ≥ ΣIkaçak/0,3, IEC 60755 serisi (10…1000 mA), Ra ≤ UL/IΔn; seri aşılırsa `null`.
+- **Güneş Kollektörü Verim Eğrisi** — Mekanik/Isıtma-Soğutma. ISO 9806 η = η0 − a1ΔT/G − a2ΔT²/G; durgunluk ΔT'sinde η = 0 testle doğrulanır. Kollektör Alanı modülünün verim girdisini üretir.
+- **Isı Pompalı Su Isıtıcı Tasarrufu** — Ev. E = V·cp·ΔT; boyler (η) ile SCOP karşılaştırması, geri ödeme.
+
+Not: iCloud, esbuild ikilisini "esbuild 2" olarak yeniden adlandırmıştı (vitest "another platform" hatası); `esbuild` adıyla kopyası konarak onarıldı (node_modules, repoda değil).
+
+**Toplam: 601 modül, core-calc 1355 test, hepsi yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)
