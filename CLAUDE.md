@@ -2005,7 +2005,7 @@ Süreç: oturum scratchpad'inde `reg.py` (spec JSON → sayfa/index/katalog), `c
 
 Testler el hesabı + sınır/özdeşlik kontrolü. Üretici betikte Python `repr` + `'`→`"` dönüşümü metindeki kesme işaretlerini (`f'c`, `62548'de`) bozdu; tsc yakaladı — **sayfa metinlerinde kesme işareti kullanma / üreteçte kaçışla**.
 
-**Toplam: 634 modül (test dosyası sayısı 633 → 638 bu partiyle), core-calc 1438 test, hepsi yeşil; core-calc ve web tsc temiz.**
+**Toplam: 633 modül (test dosyası sayısı), core-calc 1438 test, hepsi yeşil; core-calc ve web tsc temiz.**
 
 ---
 
