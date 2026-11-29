@@ -2027,6 +2027,15 @@ Planlanan beşinci modül (kompanzasyon geri ödeme) yazılmadı; EPDK reaktif s
 
 **Toplam: 641 modül (test dosyası sayısı), core-calc 1459 test, hepsi yeşil; core-calc ve web tsc temiz.**
 
+### 5en. Çelik kritik sıcaklık/plastik göçme yükü/alçıpan metrajı/Langelier indeksi: 4 modül daha
+
+- **Çelik Elemanın Yangında Kritik Sıcaklığı** — İnşaat. TS EN 1993-1-2 §4.2.4: θcr = 39,19·ln[1/(0,9674·μ0^3,833) − 1] + 482 (μ0 = 0,5 → 584,67 °C); μ0 > 1 → `null` + uygunsuz; eleman sıcaklığıyla verdict'li.
+- **Çelik Kiriş Plastik Göçme Yükü** — İnşaat. Mekanizma yöntemi wu = k·Mp/L², k = 8 / 2(3+2√2) / 16 (basit / ankastre-basit / iki ankastre).
+- **Alçıpan Bölme Duvar Malzeme Metrajı** — Ev. Levha, dikme (⌈L/aralık⌉+1), yatay profil, vida; fire payı. Select değeri string olduğu için `yuzSayisi` `z.enum(["1","2"])` (ilk sürüm sayı literal'i sayfada hata verirdi, tsc yakalamadı, sayfa-şema uyumu elle kontrol edildi).
+- **Langelier Doygunluk İndeksi** — Mekanik/Isıtma-Soğutma. LSI = pH − pHs (Carrier/APHA yaklaşık formülü); |LSI| ≤ 0,5 uygun, ≤ 1 sınırda; pH = pHs → LSI = 0 testle doğrulanır.
+
+**Toplam: 645 modül (test dosyası sayısı), core-calc 1470 test, hepsi yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)

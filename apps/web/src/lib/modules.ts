@@ -4185,6 +4185,34 @@ const EV_SERA_ISITMA_YUKU: ModuleEntry = {
   standard: "Kararlı hal iletim + hava değişimi",
 };
 
+const CELIK_KRITIK_SICAKLIK_YANGIN: ModuleEntry = {
+  id: "celik-kritik-sicaklik-yangin",
+  title: "Çelik Elemanın Yangında Kritik Sıcaklığı",
+  href: "/celik-kritik-sicaklik-yangin",
+  standard: "TS EN 1993-1-2 §4.2.4",
+};
+
+const CELIK_KIRIS_PLASTIK_GOCME_YUKU: ModuleEntry = {
+  id: "celik-kiris-plastik-gocme-yuku",
+  title: "Çelik Kiriş Plastik Göçme Yükü",
+  href: "/celik-kiris-plastik-gocme-yuku",
+  standard: "Plastik analiz (TS EN 1993-1-1 §5.6)",
+};
+
+const EV_ALCIPAN_BOLME_DUVAR_METRAJI: ModuleEntry = {
+  id: "ev-alcipan-bolme-duvar-metraji",
+  title: "Alçıpan Bölme Duvar Malzeme Metrajı",
+  href: "/ev-alcipan-bolme-duvar-metraji",
+  standard: "Geometrik metraj",
+};
+
+const LANGELIER_DOYGUNLUK_INDEKSI: ModuleEntry = {
+  id: "langelier-doygunluk-indeksi",
+  title: "Langelier Doygunluk İndeksi (Kireçlenme / Korozyon)",
+  href: "/langelier-doygunluk-indeksi",
+  standard: "Langelier / APHA 2330",
+};
+
 export const MODUL_GRUPLARI: ModuleGroup[] = [
   {
     label: "Mekanik Tesisat",
@@ -4195,6 +4223,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           SOL_HAVA_SICAKLIGI,
           BORU_YALITIMI_GERI_ODEME,
           VANA_KAVITASYON_INDEKSI,
+          LANGELIER_DOYGUNLUK_INDEKSI,
           DERECE_GUN_AYLIK_SICAKLIK,
           KAZAN_DAIRESI_HAVALANDIRMA_DEBISI,
           PRIMER_SEKONDER_AYIRICI_BYPASS,
@@ -4761,6 +4790,8 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           BETON_KAYMA_SURTUNMESI_ACI,
           CELIK_KOLON_EKSENEL_EGILME_ETKILESIMI,
           BETON_CEKME_DAYANIMI_DENEY,
+          CELIK_KRITIK_SICAKLIK_YANGIN,
+          CELIK_KIRIS_PLASTIK_GOCME_YUKU,
           BETON_KAROT_DAYANIM_DEGERLENDIRMESI,
           MAKINE_TEMELI_DOGAL_FREKANS,
           KOLON_BRESLER_BIAKSIYEL_YUK,
@@ -4827,6 +4858,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           EV_ISITILMAYAN_MAHAL_SICAKLIGI,
           EV_EGIK_YUZEY_GUNES_ISINIMI,
           EV_SERA_ISITMA_YUKU,
+          EV_ALCIPAN_BOLME_DUVAR_METRAJI,
           EV_HAVUZ_ORTUSU_TASARRUFU,
           EV_CATI_ARASI_HAVALANDIRMA_ALANI,
           EV_KONUT_HAVALANDIRMA_ASHRAE622,
