@@ -2036,6 +2036,15 @@ Planlanan beşinci modül (kompanzasyon geri ödeme) yazılmadı; EPDK reaktif s
 
 **Toplam: 645 modül (test dosyası sayısı), core-calc 1470 test, hepsi yeşil; core-calc ve web tsc temiz.**
 
+### 5eo. Sistem ısınma süresi/sigorta seçiciliği/Grashof döşeme/donatı net aralığı: 4 modül daha
+
+- **Hidronik Sistem Isınma Süresi** — Mekanik/Isıtma-Soğutma. t = (V·ρ·cp + m·c)·ΔT/(P − Pkayıp); kayıp ≥ kazan gücü → `null` + uygunsuz.
+- **Sigorta Seçicilik (Selektivite) Kontrolü** — Elektrik. IEC 60269-2: In oranı ≥ sınır (varsayılan 1,6, üretici tablosundan teyit) ve üst ön-ark I²t > alt toplam I²t; verdict'li.
+- **İki Doğrultulu Döşeme Yük Dağılımı (Grashof)** — İnşaat. qx = q·ly⁴/(lx⁴+ly⁴), Mx, My; kare döşemede Mx = ql²/16, Mx/My = (ly/lx)² testle doğrulanır; ly/lx > 2 sınırda.
+- **Kirişte Donatı Net Aralık Kontrolü** — İnşaat. TS EN 1992-1-1 §8.2 smin = max(φ; dg+5; 20), gereken genişlik ve sığan azami adet; verdict'li.
+
+**Toplam: 649 modül (test dosyası sayısı), core-calc 1482 test, hepsi yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)

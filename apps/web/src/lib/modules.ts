@@ -4213,6 +4213,34 @@ const LANGELIER_DOYGUNLUK_INDEKSI: ModuleEntry = {
   standard: "Langelier / APHA 2330",
 };
 
+const ISITMA_SISTEMI_ISINMA_SURESI: ModuleEntry = {
+  id: "isitma-sistemi-isinma-suresi",
+  title: "Hidronik Sistem Isınma Süresi",
+  href: "/isitma-sistemi-isinma-suresi",
+  standard: "Enerji dengesi",
+};
+
+const SIGORTA_SECICILIK_KONTROLU: ModuleEntry = {
+  id: "sigorta-secicilik-kontrolu",
+  title: "Sigorta Seçicilik (Selektivite) Kontrolü",
+  href: "/sigorta-secicilik-kontrolu",
+  standard: "IEC 60269-2",
+};
+
+const IKI_DOGRULTULU_DOSEME_GRASHOF: ModuleEntry = {
+  id: "iki-dogrultulu-doseme-grashof",
+  title: "İki Doğrultulu Döşeme Yük Dağılımı (Grashof)",
+  href: "/iki-dogrultulu-doseme-grashof",
+  standard: "Grashof yaklaşımı (TS 500 §11.3)",
+};
+
+const KIRISTE_DONATI_NET_ARALIK_KONTROLU: ModuleEntry = {
+  id: "kiriste-donati-net-aralik-kontrolu",
+  title: "Kirişte Donatı Net Aralık Kontrolü",
+  href: "/kiriste-donati-net-aralik-kontrolu",
+  standard: "TS EN 1992-1-1 §8.2",
+};
+
 export const MODUL_GRUPLARI: ModuleGroup[] = [
   {
     label: "Mekanik Tesisat",
@@ -4223,6 +4251,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           SOL_HAVA_SICAKLIGI,
           BORU_YALITIMI_GERI_ODEME,
           VANA_KAVITASYON_INDEKSI,
+          ISITMA_SISTEMI_ISINMA_SURESI,
           LANGELIER_DOYGUNLUK_INDEKSI,
           DERECE_GUN_AYLIK_SICAKLIK,
           KAZAN_DAIRESI_HAVALANDIRMA_DEBISI,
@@ -4518,6 +4547,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           PV_STRING_SIGORTA_SECIMI,
           AYDINLATMA_YILLIK_ENERJI_LENI,
           BARA_MESNET_ARALIGI_KISA_DEVRE,
+          SIGORTA_SECICILIK_KONTROLU,
           YANGIN_ALARM_BATARYA_KAPASITESI,
           AKIM_TRAFOSU_PRIMER_AKIM_SECIMI,
           KABLO_TAVASI_YUK_KAPASITESI,
@@ -4791,6 +4821,8 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           CELIK_KOLON_EKSENEL_EGILME_ETKILESIMI,
           BETON_CEKME_DAYANIMI_DENEY,
           CELIK_KRITIK_SICAKLIK_YANGIN,
+          KIRISTE_DONATI_NET_ARALIK_KONTROLU,
+          IKI_DOGRULTULU_DOSEME_GRASHOF,
           CELIK_KIRIS_PLASTIK_GOCME_YUKU,
           BETON_KAROT_DAYANIM_DEGERLENDIRMESI,
           MAKINE_TEMELI_DOGAL_FREKANS,
