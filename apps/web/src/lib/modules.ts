@@ -4094,6 +4094,41 @@ const EV_GUN_UZUNLUGU_GUNES_SURESI: ModuleEntry = {
   standard: "Güneş geometrisi (Duffie & Beckman)",
 };
 
+const SOL_HAVA_SICAKLIGI: ModuleEntry = {
+  id: "sol-hava-sicakligi",
+  title: "Sol-Air (Güneş-Hava) Sıcaklığı",
+  href: "/sol-hava-sicakligi",
+  standard: "ASHRAE Fundamentals (sol-air)",
+};
+
+const AYDINLATMA_UNIFORMITE_KONTROLU: ModuleEntry = {
+  id: "aydinlatma-uniformite-kontrolu",
+  title: "Aydınlatma Düzgünlüğü (Uniformite) Kontrolü",
+  href: "/aydinlatma-uniformite-kontrolu",
+  standard: "TS EN 12464-1",
+};
+
+const PV_STRING_SIGORTA_SECIMI: ModuleEntry = {
+  id: "pv-string-sigorta-secimi",
+  title: "PV String Sigortası Seçimi",
+  href: "/pv-string-sigorta-secimi",
+  standard: "IEC 62548",
+};
+
+const BETON_KAYMA_SURTUNMESI_ACI: ModuleEntry = {
+  id: "beton-kayma-surtunmesi-aci",
+  title: "Kayma Sürtünmesi Kapasitesi (Shear Friction)",
+  href: "/beton-kayma-surtunmesi-aci",
+  standard: "ACI 318-19 §22.9",
+};
+
+const EV_ISITILMAYAN_MAHAL_SICAKLIGI: ModuleEntry = {
+  id: "ev-isitilmayan-mahal-sicakligi",
+  title: "Isıtılmayan Mahal (Bodrum/Garaj) Sıcaklığı",
+  href: "/ev-isitilmayan-mahal-sicakligi",
+  standard: "TS EN ISO 13789",
+};
+
 export const MODUL_GRUPLARI: ModuleGroup[] = [
   {
     label: "Mekanik Tesisat",
@@ -4101,6 +4136,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
       {
         label: "Isıtma-Soğutma",
         modules: [
+          SOL_HAVA_SICAKLIGI,
           DERECE_GUN_AYLIK_SICAKLIK,
           KAZAN_DAIRESI_HAVALANDIRMA_DEBISI,
           PRIMER_SEKONDER_AYIRICI_BYPASS,
@@ -4392,6 +4428,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
         label: "Elektrik Tesisat",
         modules: [
           MOTOR_KAYMA_ROTOR_KAYIPLARI,
+          PV_STRING_SIGORTA_SECIMI,
           YANGIN_ALARM_BATARYA_KAPASITESI,
           AKIM_TRAFOSU_PRIMER_AKIM_SECIMI,
           KABLO_TAVASI_YUK_KAPASITESI,
@@ -4522,6 +4559,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           KABLO_KISA_DEVRE_TERMIK_KONTROLU,
           KORUMA_CIHAZI_AZAMI_KABLO_BOYU,
           PV_SEBEKE_GERILIM_YUKSELMESI,
+          AYDINLATMA_UNIFORMITE_KONTROLU,
           MOTOR_TERMIK_ROLE_AYARI,
           JENERATOR_MOTOR_KALKIS_GERILIM_COKMESI,
           KONDANSATOR_KABLO_SALTER_AKIMI,
@@ -4660,6 +4698,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           SONSUZ_SEV_STABILITESI,
           ZEMIN_SIVILASMA_GUVENLIK_SAYISI,
           BETON_SU_BUHARLASMA_HIZI_MENZEL,
+          BETON_KAYMA_SURTUNMESI_ACI,
           BETON_KAROT_DAYANIM_DEGERLENDIRMESI,
           MAKINE_TEMELI_DOGAL_FREKANS,
           KOLON_BRESLER_BIAKSIYEL_YUK,
@@ -4723,6 +4762,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           SICAK_SU_GELME_SURESI,
           CATLAK_YONTEMI_INFILTRASYON,
           EV_GUN_UZUNLUGU_GUNES_SURESI,
+          EV_ISITILMAYAN_MAHAL_SICAKLIGI,
           EV_HAVUZ_ORTUSU_TASARRUFU,
           EV_CATI_ARASI_HAVALANDIRMA_ALANI,
           EV_KONUT_HAVALANDIRMA_ASHRAE622,

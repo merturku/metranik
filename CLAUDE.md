@@ -1995,6 +1995,18 @@ Süreç: oturum scratchpad'inde `reg.py` (spec JSON → sayfa/index/katalog), `c
 
 **Toplam: 629 modül, core-calc 1424 test, hepsi yeşil; core-calc ve web tsc temiz.**
 
+### 5ek. Sol-air sıcaklığı/aydınlatma düzgünlüğü/PV string sigortası/kayma sürtünmesi/ısıtılmayan mahal: 5 modül daha
+
+- **Sol-Air (Güneş-Hava) Sıcaklığı** — Mekanik/Isıtma-Soğutma. Te = To + α·It/ho − ε·ΔR/ho (ASHRAE Fundamentals), ΔR yatay 63 / düşey 0 W/m²; q = U(Te − Ti). Kararlı hal, ısıl kütle gecikmesi yok.
+- **Aydınlatma Düzgünlüğü (Uniformite) Kontrolü** — Elektrik/Test & Kontrol. Uo = Emin/Eort, Ud = Emin/Emaks (TS EN 12464-1); gerekli Eort ve Uo ile verdict'li (%10 içi sınırda); Emin ≤ Eort ≤ Emaks Zod refine.
+- **PV String Sigortası Seçimi** — Elektrik. IEC 62548: Irev = (n−1)Isc, koruma gerekliliği, 1,5·Isc ≤ In ≤ min(2,4·Isc; Irm), gPV serisinden seçim; katsayılar/seri "teyit edin" notlu.
+- **Kayma Sürtünmesi Kapasitesi** — İnşaat. ACI 318-19 §22.9: Vn = μAvf·fy, üst sınır min(0,2f'c·Ac; (3,3+0,08f'c)Ac; 11Ac), φ = 0,75, μ monolitik 1,4/pürüzlü 1,0/pürüzsüz 0,6/çelik 0,7; gerekli Avf, verdict'li.
+- **Isıtılmayan Mahal Sıcaklığı** — Ev. TS EN ISO 13789 denge: θu = (Hiu·θi + Hue·θe)/(Hiu+Hue), b faktörü, H = ΣUA + 0,34nV.
+
+Testler el hesabı + sınır/özdeşlik kontrolü. Üretici betikte Python `repr` + `'`→`"` dönüşümü metindeki kesme işaretlerini (`f'c`, `62548'de`) bozdu; tsc yakaladı — **sayfa metinlerinde kesme işareti kullanma / üreteçte kaçışla**.
+
+**Toplam: 634 modül (test dosyası sayısı 633 → 638 bu partiyle), core-calc 1438 test, hepsi yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)
