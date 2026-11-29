@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { girisAktif, supabaseIstemci } from "@/lib/supabase";
 
 const LINKS = [
   { href: "/uygulama", label: "MODÜLLER" },
@@ -12,6 +13,21 @@ const LINKS = [
 
 export function MarketingNav() {
   const [scrolled, setScrolled] = useState(false);
+  const [girisli, setGirisli] = useState(false);
+
+  useEffect(() => {
+    const sb = supabaseIstemci();
+    if (!sb) return;
+    let iptal = false;
+    sb.auth.getSession().then(({ data }) => {
+      if (!iptal) setGirisli(Boolean(data.session));
+    });
+    const { data: abone } = sb.auth.onAuthStateChange((_o, oturum) => setGirisli(Boolean(oturum)));
+    return () => {
+      iptal = true;
+      abone.subscription.unsubscribe();
+    };
+  }, []);
 
   useEffect(() => {
     function onScroll() {
@@ -41,12 +57,22 @@ export function MarketingNav() {
           ))}
         </nav>
 
-        <Link
-          href="/uygulama"
-          className="shrink-0 border-[1.5px] border-accent px-5 py-2.5 font-semibold tracking-[0.08em] text-accent-text transition-colors hover:bg-accent hover:text-accent-fg"
-        >
-          UYGULAMAYI AÇ →
-        </Link>
+        <div className="flex shrink-0 items-center gap-4">
+          {girisAktif && (
+            <Link
+              href={girisli ? "/hesabim" : "/giris"}
+              className="font-semibold tracking-[0.08em] text-text-secondary transition-colors hover:text-white"
+            >
+              {girisli ? "HESABIM" : "GİRİŞ / KAYIT"}
+            </Link>
+          )}
+          <Link
+            href="/uygulama"
+            className="border-[1.5px] border-accent px-5 py-2.5 font-semibold tracking-[0.08em] text-accent-text transition-colors hover:bg-accent hover:text-accent-fg"
+          >
+            UYGULAMAYI AÇ →
+          </Link>
+        </div>
       </div>
     </header>
   );

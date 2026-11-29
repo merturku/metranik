@@ -34,9 +34,9 @@ export function HesapKutusu({ onNavigate }: { onNavigate?: () => void }) {
       <Link
         href="/giris"
         onClick={onNavigate}
-        className="rounded-lg border border-border px-3 py-2 text-body font-medium text-text-secondary transition-colors duration-fast hover:text-text-primary"
+        className="rounded-lg border border-accent px-3 py-2 text-center text-body font-medium text-accent-text transition-colors duration-fast hover:bg-accent hover:text-accent-fg"
       >
-        Giriş yap
+        Giriş yap / Kayıt ol
       </Link>
     );
   }
