@@ -4157,6 +4157,34 @@ const BORU_YALITIMI_GERI_ODEME: ModuleEntry = {
   standard: "EN ISO 12241 (ısı kaybı yöntemi)",
 };
 
+const VANA_KAVITASYON_INDEKSI: ModuleEntry = {
+  id: "vana-kavitasyon-indeksi",
+  title: "Vana Kavitasyon İndeksi Kontrolü",
+  href: "/vana-kavitasyon-indeksi",
+  standard: "ISA-RP75.23 / IEC 60534-8-4",
+};
+
+const BARA_MESNET_ARALIGI_KISA_DEVRE: ModuleEntry = {
+  id: "bara-mesnet-araligi-kisa-devre",
+  title: "Bara Mesnet Aralığı (Kısa Devre Dayanımı)",
+  href: "/bara-mesnet-araligi-kisa-devre",
+  standard: "IEC 60865-1 (basitleştirilmiş)",
+};
+
+const BETON_CEKME_DAYANIMI_DENEY: ModuleEntry = {
+  id: "beton-cekme-dayanimi-deney",
+  title: "Beton Çekme Dayanımı Deney Hesabı (Yarma / Eğilme)",
+  href: "/beton-cekme-dayanimi-deney",
+  standard: "TS EN 12390-5/-6",
+};
+
+const EV_SERA_ISITMA_YUKU: ModuleEntry = {
+  id: "ev-sera-isitma-yuku",
+  title: "Sera Isıtma Yükü",
+  href: "/ev-sera-isitma-yuku",
+  standard: "Kararlı hal iletim + hava değişimi",
+};
+
 export const MODUL_GRUPLARI: ModuleGroup[] = [
   {
     label: "Mekanik Tesisat",
@@ -4166,6 +4194,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
         modules: [
           SOL_HAVA_SICAKLIGI,
           BORU_YALITIMI_GERI_ODEME,
+          VANA_KAVITASYON_INDEKSI,
           DERECE_GUN_AYLIK_SICAKLIK,
           KAZAN_DAIRESI_HAVALANDIRMA_DEBISI,
           PRIMER_SEKONDER_AYIRICI_BYPASS,
@@ -4459,6 +4488,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           MOTOR_KAYMA_ROTOR_KAYIPLARI,
           PV_STRING_SIGORTA_SECIMI,
           AYDINLATMA_YILLIK_ENERJI_LENI,
+          BARA_MESNET_ARALIGI_KISA_DEVRE,
           YANGIN_ALARM_BATARYA_KAPASITESI,
           AKIM_TRAFOSU_PRIMER_AKIM_SECIMI,
           KABLO_TAVASI_YUK_KAPASITESI,
@@ -4730,6 +4760,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           BETON_SU_BUHARLASMA_HIZI_MENZEL,
           BETON_KAYMA_SURTUNMESI_ACI,
           CELIK_KOLON_EKSENEL_EGILME_ETKILESIMI,
+          BETON_CEKME_DAYANIMI_DENEY,
           BETON_KAROT_DAYANIM_DEGERLENDIRMESI,
           MAKINE_TEMELI_DOGAL_FREKANS,
           KOLON_BRESLER_BIAKSIYEL_YUK,
@@ -4795,6 +4826,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           EV_GUN_UZUNLUGU_GUNES_SURESI,
           EV_ISITILMAYAN_MAHAL_SICAKLIGI,
           EV_EGIK_YUZEY_GUNES_ISINIMI,
+          EV_SERA_ISITMA_YUKU,
           EV_HAVUZ_ORTUSU_TASARRUFU,
           EV_CATI_ARASI_HAVALANDIRMA_ALANI,
           EV_KONUT_HAVALANDIRMA_ASHRAE622,

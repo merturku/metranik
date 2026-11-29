@@ -2018,6 +2018,15 @@ Planlanan beşinci modül (kompanzasyon geri ödeme) yazılmadı; EPDK reaktif s
 
 **Toplam: 637 modül (test dosyası sayısı), core-calc 1449 test, hepsi yeşil; core-calc ve web tsc temiz.**
 
+### 5em. Vana kavitasyonu/bara mesnet aralığı/beton çekme deneyi/sera ısıtma: 4 modül daha
+
+- **Vana Kavitasyon İndeksi Kontrolü** — Mekanik/Isıtma-Soğutma. σ = (P1 − Pv)/(P1 − P2), eşikler 2,5 / 1,5 (pratik, üreticiden teyit notlu), verdict'li; P1 > P2 ve P1 > Pv Zod refine.
+- **Bara Mesnet Aralığı (Kısa Devre)** — Elektrik. IEC 60865-1 basitleştirilmiş statik: f = 0,75·(μ0/2π)·ip²/a, L = √(kWσ/f), k = 8/12; azami aralıkta gerilme = izin gerilme testle doğrulanır. Dinamik büyütme yok.
+- **Beton Çekme Dayanımı Deney Hesabı** — İnşaat. TS EN 12390-6 yarmada (2F/πLd), TS EN 12390-5 3/4 noktalı eğilme; EC2 fctm dönüşümleri bilgi amaçlı.
+- **Sera Isıtma Yükü** — Ev. [U·A(1−r) + 0,34nV]·ΔT, gece perdesi etkisi, W/m².
+
+**Toplam: 641 modül (test dosyası sayısı), core-calc 1459 test, hepsi yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)
