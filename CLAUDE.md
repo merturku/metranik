@@ -2007,6 +2007,17 @@ Testler el hesabı + sınır/özdeşlik kontrolü. Üretici betikte Python `repr
 
 **Toplam: 633 modül (test dosyası sayısı), core-calc 1438 test, hepsi yeşil; core-calc ve web tsc temiz.**
 
+### 5el. Eğik yüzey ışınımı/LENI/çelik kolon etkileşimi/boru yalıtımı geri ödeme: 4 modül daha
+
+- **Eğik Yüzeye Gelen Güneş Işınımı** — Ev. İzotropik gökyüzü (Duffie & Beckman): doğrudan + yayılı + yansıyan; β = 0'da yatay toplama iner (testle doğrulanır), güneş yüzey arkasındaysa doğrudan bileşen 0.
+- **Aydınlatma Yıllık Enerji Göstergesi (LENI)** — Elektrik. EN 15193-1 W = Pn·Fc·(tD·FO·FD + tN)/1000 + parazitik; gündüz+gece ≤ 8760 h Zod refine.
+- **Çelik Kolon Eksenel + Eğilme Etkileşimi** — İnşaat. TS EN 1993-1-1 §6.3.3 tutucu doğrusal toplam (kij kullanılmaz), verdict'li (≤ 0,95 uygun).
+- **Boru Yalıtımı Enerji Tasarrufu ve Geri Ödeme** — Mekanik/Isıtma-Soğutma. Çıplak/yalıtımlı silindirik direnç ağı farkı → yakıt tasarrufu → basit geri ödeme; tasarruf yoksa `null`.
+
+Planlanan beşinci modül (kompanzasyon geri ödeme) yazılmadı; EPDK reaktif sınırı teyit edilemediği için ertelendi.
+
+**Toplam: 637 modül (test dosyası sayısı), core-calc 1449 test, hepsi yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)

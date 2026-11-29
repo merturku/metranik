@@ -4129,6 +4129,34 @@ const EV_ISITILMAYAN_MAHAL_SICAKLIGI: ModuleEntry = {
   standard: "TS EN ISO 13789",
 };
 
+const EV_EGIK_YUZEY_GUNES_ISINIMI: ModuleEntry = {
+  id: "ev-egik-yuzey-gunes-isinimi",
+  title: "Eğik Yüzeye Gelen Güneş Işınımı",
+  href: "/ev-egik-yuzey-gunes-isinimi",
+  standard: "Duffie & Beckman (izotropik gökyüzü)",
+};
+
+const AYDINLATMA_YILLIK_ENERJI_LENI: ModuleEntry = {
+  id: "aydinlatma-yillik-enerji-leni",
+  title: "Aydınlatma Yıllık Enerji Göstergesi (LENI)",
+  href: "/aydinlatma-yillik-enerji-leni",
+  standard: "EN 15193-1",
+};
+
+const CELIK_KOLON_EKSENEL_EGILME_ETKILESIMI: ModuleEntry = {
+  id: "celik-kolon-eksenel-egilme-etkilesimi",
+  title: "Çelik Kolon Eksenel + Eğilme Etkileşimi",
+  href: "/celik-kolon-eksenel-egilme-etkilesimi",
+  standard: "TS EN 1993-1-1 §6.3.3 (tutucu)",
+};
+
+const BORU_YALITIMI_GERI_ODEME: ModuleEntry = {
+  id: "boru-yalitimi-geri-odeme",
+  title: "Boru Yalıtımı Enerji Tasarrufu ve Geri Ödeme",
+  href: "/boru-yalitimi-geri-odeme",
+  standard: "EN ISO 12241 (ısı kaybı yöntemi)",
+};
+
 export const MODUL_GRUPLARI: ModuleGroup[] = [
   {
     label: "Mekanik Tesisat",
@@ -4137,6 +4165,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
         label: "Isıtma-Soğutma",
         modules: [
           SOL_HAVA_SICAKLIGI,
+          BORU_YALITIMI_GERI_ODEME,
           DERECE_GUN_AYLIK_SICAKLIK,
           KAZAN_DAIRESI_HAVALANDIRMA_DEBISI,
           PRIMER_SEKONDER_AYIRICI_BYPASS,
@@ -4429,6 +4458,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
         modules: [
           MOTOR_KAYMA_ROTOR_KAYIPLARI,
           PV_STRING_SIGORTA_SECIMI,
+          AYDINLATMA_YILLIK_ENERJI_LENI,
           YANGIN_ALARM_BATARYA_KAPASITESI,
           AKIM_TRAFOSU_PRIMER_AKIM_SECIMI,
           KABLO_TAVASI_YUK_KAPASITESI,
@@ -4699,6 +4729,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           ZEMIN_SIVILASMA_GUVENLIK_SAYISI,
           BETON_SU_BUHARLASMA_HIZI_MENZEL,
           BETON_KAYMA_SURTUNMESI_ACI,
+          CELIK_KOLON_EKSENEL_EGILME_ETKILESIMI,
           BETON_KAROT_DAYANIM_DEGERLENDIRMESI,
           MAKINE_TEMELI_DOGAL_FREKANS,
           KOLON_BRESLER_BIAKSIYEL_YUK,
@@ -4763,6 +4794,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
           CATLAK_YONTEMI_INFILTRASYON,
           EV_GUN_UZUNLUGU_GUNES_SURESI,
           EV_ISITILMAYAN_MAHAL_SICAKLIGI,
+          EV_EGIK_YUZEY_GUNES_ISINIMI,
           EV_HAVUZ_ORTUSU_TASARRUFU,
           EV_CATI_ARASI_HAVALANDIRMA_ALANI,
           EV_KONUT_HAVALANDIRMA_ASHRAE622,
