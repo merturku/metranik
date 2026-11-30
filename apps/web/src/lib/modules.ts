@@ -4241,6 +4241,34 @@ const KIRISTE_DONATI_NET_ARALIK_KONTROLU: ModuleEntry = {
   standard: "TS EN 1992-1-1 §8.2",
 };
 
+const KOMPANSATOR_EKSENEL_KUVVETI: ModuleEntry = {
+  id: "kompansator-eksenel-kuvveti",
+  title: "Kompansatör (Genleşme Körüğü) Eksenel Kuvveti",
+  href: "/kompansator-eksenel-kuvveti",
+  standard: "EJMA / TS EN 14917",
+};
+
+const ASENKRON_MOTOR_KLOSS_TORK: ModuleEntry = {
+  id: "asenkron-motor-kloss-tork",
+  title: "Asenkron Motor Moment–Kayma Eğrisi (Kloss)",
+  href: "/asenkron-motor-kloss-tork",
+  standard: "Kloss formülü / IEC 60034-1",
+};
+
+const KAPASITE_TASARIMI_KESME_KUVVETI: ModuleEntry = {
+  id: "kapasite-tasarimi-kesme-kuvveti",
+  title: "Kiriş Kapasite Tasarımı Kesme Kuvveti (Ve)",
+  href: "/kapasite-tasarimi-kesme-kuvveti",
+  standard: "TBDY 2018 §7.4.5",
+};
+
+const EV_KUCUK_RUZGAR_TURBINI_GUCU: ModuleEntry = {
+  id: "ev-kucuk-ruzgar-turbini-gucu",
+  title: "Küçük Rüzgâr Türbini Gücü",
+  href: "/ev-kucuk-ruzgar-turbini-gucu",
+  standard: "P = ½ρAv³Cp (Betz)",
+};
+
 export const MODUL_GRUPLARI: ModuleGroup[] = [
   {
     label: "Mekanik Tesisat",
@@ -4502,6 +4530,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
       {
         label: "Montaj",
         modules: [
+          KOMPANSATOR_EKSENEL_KUVVETI,
           RULMAN_OMRU_L10,
           BORU_DIRSEGI_BASINC_ITME_KUVVETI,
           HIDROSTATIK_TEST_EK_SU_HACMI,
@@ -4543,6 +4572,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
       {
         label: "Elektrik Tesisat",
         modules: [
+          ASENKRON_MOTOR_KLOSS_TORK,
           MOTOR_KAYMA_ROTOR_KAYIPLARI,
           PV_STRING_SIGORTA_SECIMI,
           AYDINLATMA_YILLIK_ENERJI_LENI,
@@ -4697,6 +4727,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
       {
         label: "İnşaat Hesapları",
         modules: [
+          KAPASITE_TASARIMI_KESME_KUVVETI,
           ONGERMELI_BULON_SURTUNME_BIRLESIMI,
           ELASTIK_ZEMIN_UZERINDE_KIRIS_HETENYI,
           BETON_ANKRAJ_CEKME_KONISI_KOPMA,
@@ -4869,6 +4900,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
       {
         label: "Ev",
         modules: [
+          EV_KUCUK_RUZGAR_TURBINI_GUCU,
           PENCERE_DEGISTIRME_GERI_ODEME,
           KONUT_NEM_DENGESI_HAVALANDIRMA,
           GUN_ISIGI_FAKTORU_BRE,

@@ -1943,3 +1943,11 @@ export { ikiDogrultuluDosemeGrashof } from "./modules/iki-dogrultulu-doseme-gras
 export type { IkiDogrultuluDosemeGrashofInput, IkiDogrultuluDosemeGrashofOutput } from "./modules/iki-dogrultulu-doseme-grashof";
 export { kiristeDonatiNetAralikKontrolu } from "./modules/kiriste-donati-net-aralik-kontrolu";
 export type { KiristeDonatiNetAralikKontroluInput, KiristeDonatiNetAralikKontroluOutput } from "./modules/kiriste-donati-net-aralik-kontrolu";
+export { kompansatorEksenelKuvveti } from "./modules/kompansator-eksenel-kuvveti";
+export type { KompansatorEksenelKuvvetiInput, KompansatorEksenelKuvvetiOutput } from "./modules/kompansator-eksenel-kuvveti";
+export { asenkronMotorKlossTork } from "./modules/asenkron-motor-kloss-tork";
+export type { AsenkronMotorKlossTorkInput, AsenkronMotorKlossTorkOutput } from "./modules/asenkron-motor-kloss-tork";
+export { kapasiteTasarimiKesmeKuvveti } from "./modules/kapasite-tasarimi-kesme-kuvveti";
+export type { KapasiteTasarimiKesmeKuvvetiInput, KapasiteTasarimiKesmeKuvvetiOutput } from "./modules/kapasite-tasarimi-kesme-kuvveti";
+export { evKucukRuzgarTurbiniGucu } from "./modules/ev-kucuk-ruzgar-turbini-gucu";
+export type { EvKucukRuzgarTurbiniGucuInput, EvKucukRuzgarTurbiniGucuOutput } from "./modules/ev-kucuk-ruzgar-turbini-gucu";

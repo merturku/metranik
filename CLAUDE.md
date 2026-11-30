@@ -2045,6 +2045,17 @@ Planlanan beşinci modül (kompanzasyon geri ödeme) yazılmadı; EPDK reaktif s
 
 **Toplam: 649 modül (test dosyası sayısı), core-calc 1482 test, hepsi yeşil; core-calc ve web tsc temiz.**
 
+### 5ep. Kompansatör kuvveti/Kloss moment–kayma/kapasite tasarımı kesmesi/küçük rüzgâr türbini: 4 modül daha
+
+- **Kompansatör (Genleşme Körüğü) Eksenel Kuvveti** — Mekanik/Montaj. F = P·A_eff + k·δ (EJMA / TS EN 14917); A_eff ve k üretici verisi.
+- **Asenkron Motor Moment–Kayma Eğrisi (Kloss)** — Elektrik. T = 2Tmaks/(s/sk + sk/s), sk = sn(λ + √(λ²−1)); T(sn) = Tn ve T(sk) = Tmaks testle doğrulanır.
+- **Kiriş Kapasite Tasarımı Kesme Kuvveti (Ve)** — İnşaat. Ve = Vdy ± β(Mri+Mrj)/ln (TBDY 2018 §7.4.5); β = 1,4 girdi, madde/değer "teyit edin" notlu.
+- **Küçük Rüzgâr Türbini Gücü** — Ev. P = ½ρAv³Cp·η; Cp > 16/27 (Betz) uygunsuz.
+
+Ayrıca bu oturumda önceki oturumdan kalan SEO işi (modül başına `layout.tsx` + `modulMeta`, hakkında/iletişim sayfaları, robots/sitemap) tsc doğrulamasıyla commit'lendi. **Yeni modülde `page.tsx` yanında `layout.tsx` (modulMeta) da eklenir.**
+
+**Toplam: 653 modül (test dosyası sayısı), core-calc 1493 test, hepsi yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)
