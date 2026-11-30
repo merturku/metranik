@@ -2,11 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { AppSidebar } from "@/components/app-sidebar";
 import { KvkkBanner } from "@/components/kvkk-banner";
+import { OG_GORSEL, SITE_URL } from "@/lib/seo";
 import "../globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Metranik — Uygulama",
-  description: "Hesap modülleri",
+  description: "Standart atıflı, ücretsiz mühendislik hesap modülleri.",
+  openGraph: { type: "website", locale: "tr_TR", siteName: "Metranik", title: "Metranik — Uygulama", images: [OG_GORSEL] },
+  twitter: { card: "summary_large_image", images: [OG_GORSEL.url] },
 };
 
 export default function AppLayout({

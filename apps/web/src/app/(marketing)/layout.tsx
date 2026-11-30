@@ -2,21 +2,22 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { MarketingNav } from "@/components/marketing-nav";
 import { KvkkBanner } from "@/components/kvkk-banner";
+import { OG_GORSEL, SITE_URL, modulSayisiMetni } from "@/lib/seo";
 import "../globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://metranik.vercel.app"),
+  metadataBase: new URL(SITE_URL),
   title: "Metranik — Mühendislik Hesap Platformu",
-  description:
-    "Mekanik, elektrik, inşaat ve ev hesapları için standart atıflı, ücretsiz mühendislik hesap platformu: 590+ modül, IFC metraj, PDF ve Excel çıktısı.",
+  description: `Mekanik, elektrik, inşaat ve ev hesapları için standart atıflı, ücretsiz mühendislik hesap platformu: ${modulSayisiMetni()} modül, IFC metraj, PDF ve Excel çıktısı.`,
   openGraph: {
     type: "website",
     locale: "tr_TR",
     siteName: "Metranik",
     title: "Metranik — Mühendislik Hesap Platformu",
-    description:
-      "590+ standart atıflı mühendislik hesap modülü. Üyeliksiz, ücretsiz, tarayıcıda çalışır.",
+    description: `${modulSayisiMetni()} standart atıflı mühendislik hesap modülü. Üyeliksiz, ücretsiz, tarayıcıda çalışır.`,
+    images: [OG_GORSEL],
   },
+  twitter: { card: "summary_large_image", images: [OG_GORSEL.url] },
 };
 
 export default function MarketingLayout({
@@ -56,6 +57,12 @@ export default function MarketingLayout({
               </a>
               <Link href="/uygulama" className="transition-colors duration-300 hover:text-text-primary">
                 Modüller
+              </Link>
+              <Link href="/hakkinda" className="transition-colors duration-300 hover:text-text-primary">
+                Hakkında
+              </Link>
+              <Link href="/iletisim" className="transition-colors duration-300 hover:text-text-primary">
+                İletişim
               </Link>
               <Link href="/kvkk" className="transition-colors duration-300 hover:text-text-primary">
                 KVKK
