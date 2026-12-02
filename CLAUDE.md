@@ -2056,6 +2056,17 @@ Ayrıca bu oturumda önceki oturumdan kalan SEO işi (modül başına `layout.ts
 
 **Toplam: 653 modül (test dosyası sayısı), core-calc 1493 test, hepsi yeşil; core-calc ve web tsc temiz.**
 
+### 5eq. Pompa özgül hızı/trafo kademe ayarı/güçlü kolon–zayıf kiriş/ev nemlendirici: 4 modül daha
+
+- **Pompa Özgül (Spesifik) Hızı ve Çark Tipi** — Mekanik/Isıtma-Soğutma. Ns = n√Q/H^0,75, ABD birimi karşılığı (×51,65) ve radyal/karma/eksenel sınıflaması (kitap aralıkları).
+- **Trafo Kademe (Tap) Ayarı ile Sekonder Gerilim** — Elektrik. Hedef sekonder gerilime en yakın kademe, toleransla verdict'li (IEC 60076-1).
+- **Güçlü Kolon – Zayıf Kiriş Kontrolü** — İnşaat. ΣMr,kolon ≥ 1,2·ΣMr,kiriş (TBDY 2018 §7.3.4.1; β girdi, teyit notlu), verdict'li.
+- **Ev Nemlendirici Kapasitesi** — Ev. ṁ = V·n·ρ·(W_hedef − W_dış), Magnus psikrometrisi; dış hava nemliyse 0 + sınırda.
+
+Testler el hesabı + özdeşlik/sınır kontrolü. Üretici betik oturum scratchpad'inde (repoda değil).
+
+**Toplam: 657 modül (test dosyası sayısı), core-calc 1504 test, hepsi yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)

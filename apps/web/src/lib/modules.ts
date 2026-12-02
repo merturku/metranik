@@ -4269,6 +4269,34 @@ const EV_KUCUK_RUZGAR_TURBINI_GUCU: ModuleEntry = {
   standard: "P = ½ρAv³Cp (Betz)",
 };
 
+const POMPA_SPESIFIK_HIZ: ModuleEntry = {
+  id: "pompa-spesifik-hiz",
+  title: "Pompa Özgül (Spesifik) Hızı ve Çark Tipi",
+  href: "/pompa-spesifik-hiz",
+  standard: "Ns = n√Q/H^0,75 (Stepanoff)",
+};
+
+const TRAFO_KADEME_AYARI: ModuleEntry = {
+  id: "trafo-kademe-ayari",
+  title: "Trafo Kademe (Tap) Ayarı ile Sekonder Gerilim",
+  href: "/trafo-kademe-ayari",
+  standard: "IEC 60076-1",
+};
+
+const GUCLU_KOLON_ZAYIF_KIRIS: ModuleEntry = {
+  id: "guclu-kolon-zayif-kiris",
+  title: "Güçlü Kolon – Zayıf Kiriş Kontrolü",
+  href: "/guclu-kolon-zayif-kiris",
+  standard: "TBDY 2018 §7.3.4.1",
+};
+
+const EV_NEMLENDIRICI_KAPASITESI: ModuleEntry = {
+  id: "ev-nemlendirici-kapasitesi",
+  title: "Ev Nemlendirici Kapasitesi",
+  href: "/ev-nemlendirici-kapasitesi",
+  standard: "Psikrometri (Magnus)",
+};
+
 export const MODUL_GRUPLARI: ModuleGroup[] = [
   {
     label: "Mekanik Tesisat",
@@ -4276,6 +4304,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
       {
         label: "Isıtma-Soğutma",
         modules: [
+          POMPA_SPESIFIK_HIZ,
           SOL_HAVA_SICAKLIGI,
           BORU_YALITIMI_GERI_ODEME,
           VANA_KAVITASYON_INDEKSI,
@@ -4572,6 +4601,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
       {
         label: "Elektrik Tesisat",
         modules: [
+          TRAFO_KADEME_AYARI,
           ASENKRON_MOTOR_KLOSS_TORK,
           MOTOR_KAYMA_ROTOR_KAYIPLARI,
           PV_STRING_SIGORTA_SECIMI,
@@ -4727,6 +4757,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
       {
         label: "İnşaat Hesapları",
         modules: [
+          GUCLU_KOLON_ZAYIF_KIRIS,
           KAPASITE_TASARIMI_KESME_KUVVETI,
           ONGERMELI_BULON_SURTUNME_BIRLESIMI,
           ELASTIK_ZEMIN_UZERINDE_KIRIS_HETENYI,
@@ -4900,6 +4931,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
       {
         label: "Ev",
         modules: [
+          EV_NEMLENDIRICI_KAPASITESI,
           EV_KUCUK_RUZGAR_TURBINI_GUCU,
           PENCERE_DEGISTIRME_GERI_ODEME,
           KONUT_NEM_DENGESI_HAVALANDIRMA,
