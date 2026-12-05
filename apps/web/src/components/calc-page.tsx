@@ -291,6 +291,16 @@ export function CalcPage<I extends Record<string, unknown>, O>({
           <Caption className="uppercase text-text-tertiary">
             {DISIPLIN_ETIKET[mod.discipline]} · {standardsLabel}
           </Caption>
+          <p
+            className="no-print mt-1 inline-flex rounded-[2px] border border-border px-2 py-0.5 text-caption text-text-secondary"
+            title={
+              mod.standards.length > 0
+                ? "Bu modül açık standart/yöntem atfıyla hesaplar; sürüm ve tablo değerlerini yerel baskıdan teyit edin."
+                : "Bu modül standart numarası olmayan fizik/mühendislik ilişkisine dayanır; formül yöntem panelinde görünür."
+            }
+          >
+            {mod.standards.length > 0 ? "Standart atıflı" : "Fizik ilişkisi · standart yok"}
+          </p>
           <div className="mt-2 flex items-start justify-between gap-3">
             <Headline>{mod.title}</Headline>
             <button

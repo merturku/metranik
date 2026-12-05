@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { AppSidebar } from "@/components/app-sidebar";
 import { KvkkBanner } from "@/components/kvkk-banner";
+import { SwKayit } from "@/components/sw-kayit";
 import { OG_GORSEL, SITE_URL } from "@/lib/seo";
 import "../globals.css";
 
@@ -44,6 +45,7 @@ export default function AppLayout({
           <main className="min-w-0 flex-1 overflow-y-auto">{children}</main>
         </div>
         <KvkkBanner />
+        <SwKayit />
       </body>
     </html>
   );

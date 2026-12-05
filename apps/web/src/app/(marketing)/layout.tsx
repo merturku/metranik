@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { MarketingNav } from "@/components/marketing-nav";
 import { KvkkBanner } from "@/components/kvkk-banner";
+import { SwKayit } from "@/components/sw-kayit";
 import { OG_GORSEL, SITE_URL, modulSayisiMetni } from "@/lib/seo";
 import "../globals.css";
 
@@ -74,6 +75,7 @@ export default function MarketingLayout({
           </div>
         </footer>
         <KvkkBanner />
+        <SwKayit />
       </body>
     </html>
   );
