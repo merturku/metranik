@@ -37,12 +37,12 @@ export default function MarketingLayout({
         <div className="pt-[124px]">{children}</div>
 
         <footer className="border-t border-border px-10 py-10">
-          <div className="mx-auto flex max-w-[1140px] flex-col items-center gap-4 text-center sm:flex-row sm:justify-between sm:text-left">
+          <div className="mx-auto flex max-w-[1140px] flex-col items-center gap-5 text-center">
             <span className="font-display text-xl font-bold tracking-[0.04em]">
               <span className="text-white">METRA</span>
               <span className="text-accent-text">NİK</span>
             </span>
-            <nav className="flex flex-wrap items-center justify-center gap-4 text-xs text-text-secondary">
+            <nav className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-text-secondary">
               <a href="/rehber" className="transition-colors duration-300 hover:text-text-primary">
                 Hesap Rehberleri
               </a>
@@ -68,7 +68,7 @@ export default function MarketingLayout({
                 KVKK
               </Link>
             </nav>
-            <p className="text-xs text-text-tertiary">
+            <p className="max-w-xl text-xs text-text-tertiary">
               Beta sürümü · Ön boyutlandırma aracıdır; nihai karar mühendis kontrolü gerektirir.
             </p>
           </div>
