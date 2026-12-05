@@ -2067,6 +2067,15 @@ Testler el hesabı + özdeşlik/sınır kontrolü. Üretici betik oturum scratch
 
 **Toplam: 657 modül (test dosyası sayısı), core-calc 1504 test, hepsi yeşil; core-calc ve web tsc temiz.**
 
+### 5er. Termosifon basıncı/indirme iletkeni sayısı/Icr/rüzgârla havalandırma: 4 modül daha
+
+- **Doğal (Termosifon) Sirkülasyon Basıncı** — Mekanik/Isıtma-Soğutma. Δp = g·h·(ρdönüş − ρgidiş), ρ Tanaka (2001); 80/60 °C, 5 m ≈ 558 Pa (tablo yoğunluklarıyla çapraz kontrol).
+- **Paratoner İndirme İletkeni Sayısı** — Elektrik. TS EN 62305-3 Tablo 4 aralıkları (10/10/15/20 m, "teyit edin" notlu), n = max(2; ⌈çevre/aralık⌉).
+- **Çatlamış Kesit Atalet Momenti (Icr)** — İnşaat. b·x²/2 = n·As(d − x) denge testiyle doğrulanır; Branson Ie modülünün Icr girdisini üretir.
+- **Rüzgârla Doğal (Çapraz) Havalandırma Debisi** — Ev. ASHRAE Böl. 16 Q = Cv·Aeff·U; Baca Etkisi modülünün rüzgâr tamamlayıcısı.
+
+**Toplam: 661 modül (test dosyası sayısı), core-calc 1519 test, hepsi yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)

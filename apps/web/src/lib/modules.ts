@@ -4297,6 +4297,34 @@ const EV_NEMLENDIRICI_KAPASITESI: ModuleEntry = {
   standard: "Psikrometri (Magnus)",
 };
 
+const TERMOSIFON_DOLASIM_BASINCI: ModuleEntry = {
+  id: "termosifon-dolasim-basinci",
+  title: "Doğal (Termosifon) Sirkülasyon Basıncı",
+  href: "/termosifon-dolasim-basinci",
+  standard: "Δp = g·h·Δρ (Tanaka 2001)",
+};
+
+const PARATONER_INDIRME_ILETKENI_SAYISI: ModuleEntry = {
+  id: "paratoner-indirme-iletkeni-sayisi",
+  title: "Paratoner İndirme İletkeni Sayısı",
+  href: "/paratoner-indirme-iletkeni-sayisi",
+  standard: "TS EN 62305-3 Tablo 4",
+};
+
+const KESIT_CATLAMIS_ATALET_ICR: ModuleEntry = {
+  id: "kesit-catlamis-atalet-icr",
+  title: "Çatlamış Kesit Atalet Momenti (Icr)",
+  href: "/kesit-catlamis-atalet-icr",
+  standard: "Elastik çatlamış kesit teorisi",
+};
+
+const EV_RUZGAR_DOGAL_HAVALANDIRMA: ModuleEntry = {
+  id: "ev-ruzgar-dogal-havalandirma",
+  title: "Rüzgârla Doğal (Çapraz) Havalandırma Debisi",
+  href: "/ev-ruzgar-dogal-havalandirma",
+  standard: "ASHRAE Fundamentals Böl. 16",
+};
+
 export const MODUL_GRUPLARI: ModuleGroup[] = [
   {
     label: "Mekanik Tesisat",
@@ -4304,6 +4332,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
       {
         label: "Isıtma-Soğutma",
         modules: [
+          TERMOSIFON_DOLASIM_BASINCI,
           POMPA_SPESIFIK_HIZ,
           SOL_HAVA_SICAKLIGI,
           BORU_YALITIMI_GERI_ODEME,
@@ -4601,6 +4630,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
       {
         label: "Elektrik Tesisat",
         modules: [
+          PARATONER_INDIRME_ILETKENI_SAYISI,
           TRAFO_KADEME_AYARI,
           ASENKRON_MOTOR_KLOSS_TORK,
           MOTOR_KAYMA_ROTOR_KAYIPLARI,
@@ -4757,6 +4787,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
       {
         label: "İnşaat Hesapları",
         modules: [
+          KESIT_CATLAMIS_ATALET_ICR,
           GUCLU_KOLON_ZAYIF_KIRIS,
           KAPASITE_TASARIMI_KESME_KUVVETI,
           ONGERMELI_BULON_SURTUNME_BIRLESIMI,
@@ -4931,6 +4962,7 @@ export const MODUL_GRUPLARI: ModuleGroup[] = [
       {
         label: "Ev",
         modules: [
+          EV_RUZGAR_DOGAL_HAVALANDIRMA,
           EV_NEMLENDIRICI_KAPASITESI,
           EV_KUCUK_RUZGAR_TURBINI_GUCU,
           PENCERE_DEGISTIRME_GERI_ODEME,
