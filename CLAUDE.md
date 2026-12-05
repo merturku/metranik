@@ -2085,6 +2085,14 @@ Testler el hesabı + özdeşlik/sınır kontrolü. Üretici betik oturum scratch
 - Web: `lib/akislar.ts`, `components/akis-page.tsx` (canlı hesap, PDF/Excel/Kaydet), `/akis` ve `/akis/[id]`, kenar çubuğunda "Hesap Akışları", sitemap.
 - Doğrulama: core-calc 662 dosya / 1521 test yeşil; web tsc temiz. **`next build` iCloud I/O kilidi yüzünden tamamlanamadı (25 dk %0 CPU, ETIMEDOUT) — rota yalnız tsc ile doğrulandı; Vercel derlemesini kontrol et.**
 
+### 5et. Ücretsiz-öncelik listesinin kalanı: antetli PDF, güven rozeti, duyarlılık grafiği, offline PWA
+
+- **Antetli PDF:** yeni iş gerekmedi — `lib/firma.ts` + `/ayarlar` (firma adı/adres/logo) + `FirmaBasligi` zaten PDF/Excel başlığına basıyor.
+- **Standart durumu rozeti** (`CalcPage`): `mod.standards` doluysa "Standart atıflı", boşsa "Fizik ilişkisi · standart yok" (veriden otomatik; test kaynağı makine-okunur olmadığından "çözümlü örnek" ayrımı YAPILMADI).
+- **Duyarlılık grafiği** (`components/duyarlilik-grafigi.tsx`): seçilen sayısal girdi ×0,5–×1,5 taranır (21 nokta), her nokta modül motoruyla hesaplanır; geçersiz noktalar atlanır; SVG, tema değişkenleriyle. Tarayıcıda görsel doğrulanmadı (iCloud'da `next build` takılıyor).
+- **Offline PWA:** `app/manifest.ts`, `public/sw.js` (static/font/wasm önbellek-öncelikli, sayfalar ağ-öncelikli; `/api` ve 3. taraf önbelleğe alınmaz), `components/sw-kayit.tsx` (yalnız üretimde), ikonlar og.png'den kırpıldı (`sips`). Çevrimdışı davranış gerçek tarayıcıda denenmedi.
+- Kalan: Supabase ücretsiz hesabı açılıp anahtarların Vercel'e girilmesi (kullanıcı işi).
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)

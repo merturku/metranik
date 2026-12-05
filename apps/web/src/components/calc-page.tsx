@@ -7,6 +7,7 @@ import type { CalcModule, CalcResult } from "@metranik/core-calc";
 import { recordCalc, bugunSayisi } from "@/lib/recent-calcs";
 import { firmaGetir, firmaCsvSatirlari } from "@/lib/firma";
 import { FirmaBasligi } from "@/components/firma-basligi";
+import { DuyarlilikGrafigi } from "@/components/duyarlilik-grafigi";
 import { ilgiliModuller, modulKonumu } from "@/lib/modules";
 import {
   csvOlustur,
@@ -481,6 +482,8 @@ export function CalcPage<I extends Record<string, unknown>, O>({
                   ))}
                 </dl>
               </div>
+
+              <DuyarlilikGrafigi module={mod} fields={fields} values={values} mainValueKey={mainValueKey} mainUnit={mainUnit} />
 
               <div className="print-only mt-6 border-t border-border pt-4">
                 <FirmaBasligi />
