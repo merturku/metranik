@@ -2074,7 +2074,7 @@ Testler el hesabı + özdeşlik/sınır kontrolü. Üretici betik oturum scratch
 - **Çatlamış Kesit Atalet Momenti (Icr)** — İnşaat. b·x²/2 = n·As(d − x) denge testiyle doğrulanır; Branson Ie modülünün Icr girdisini üretir.
 - **Rüzgârla Doğal (Çapraz) Havalandırma Debisi** — Ev. ASHRAE Böl. 16 Q = Cv·Aeff·U; Baca Etkisi modülünün rüzgâr tamamlayıcısı.
 
-**Toplam: 661 modül (test dosyası sayısı), core-calc 1519 test, hepsi yeşil; core-calc ve web tsc temiz.**
+**Toplam: 661 modül (test dosyası sayısı), core-calc 1517 test, hepsi yeşil; core-calc ve web tsc temiz.**
 
 ---
 
