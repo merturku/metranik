@@ -2076,6 +2076,15 @@ Testler el hesabı + özdeşlik/sınır kontrolü. Üretici betik oturum scratch
 
 **Toplam: 661 modül (test dosyası sayısı), core-calc 1517 test, hepsi yeşil; core-calc ve web tsc temiz.**
 
+### 5es. Zincirleme hesap akışları (Hesap Akışları) — ilk akış: Kazan Dairesi
+
+Ücretsiz-öncelik kararı (2026-12-05, bütçe yok): ücretli hiçbir servise bağımlı olmayan sıra — (1) akışlar, (2) antetli PDF (`lib/firma.ts` + `FirmaBasligi` zaten vardı), (3) güven rozeti, (4) duyarlılık grafiği, (5) offline PWA, (6) Supabase ücretsiz plan. AI asistan Anthropic API ücretli olduğundan anahtar girilmedikçe kapalı kalır.
+
+- `packages/core-calc/src/flows/akis.ts`: `AkisTanim`/`AkisAdim` + `akisCalistir` (adım adım; girdi = kullanıcı alanları + önceki sonuçlardan `turet`; hata olursa sonrakiler "bekliyor"). Sayıyı yine modül motoru üretir (§3).
+- `flows/kazan-dairesi.ts`: ısı yükü → kazan → devre debisi → boru kaybı → pompa noktası (+ genleşme tankı). Testte elle zincir doğrulaması (78 kW → 98,67 kW paylı → 4,243 m³/h; Darcy elle).
+- Web: `lib/akislar.ts`, `components/akis-page.tsx` (canlı hesap, PDF/Excel/Kaydet), `/akis` ve `/akis/[id]`, kenar çubuğunda "Hesap Akışları", sitemap.
+- Doğrulama: core-calc 662 dosya / 1521 test yeşil; web tsc temiz. **`next build` iCloud I/O kilidi yüzünden tamamlanamadı (25 dk %0 CPU, ETIMEDOUT) — rota yalnız tsc ile doğrulandı; Vercel derlemesini kontrol et.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)

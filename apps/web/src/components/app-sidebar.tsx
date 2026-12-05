@@ -77,6 +77,17 @@ export function AppSidebar() {
           Ayarlar
         </Link>
         <Link
+          href="/akis"
+          onClick={() => setSidebarOpen(false)}
+          className={`rounded-lg px-3 py-2 text-body font-medium transition-colors duration-fast ${
+            pathname.startsWith("/akis")
+              ? "bg-accent/10 text-accent-text"
+              : "text-text-secondary hover:text-text-primary"
+          }`}
+        >
+          Hesap Akışları
+        </Link>
+        <Link
           href="/ifc-metraj"
           onClick={() => setSidebarOpen(false)}
           className={`rounded-lg px-3 py-2 text-body font-medium transition-colors duration-fast ${

@@ -1967,3 +1967,6 @@ export { kesitCatlamisAtaletIcr } from "./modules/kesit-catlamis-atalet-icr";
 export type { KesitCatlamisAtaletIcrInput, KesitCatlamisAtaletIcrOutput } from "./modules/kesit-catlamis-atalet-icr";
 export { evRuzgarDogalHavalandirma } from "./modules/ev-ruzgar-dogal-havalandirma";
 export type { EvRuzgarDogalHavalandirmaInput, EvRuzgarDogalHavalandirmaOutput } from "./modules/ev-ruzgar-dogal-havalandirma";
+export { akisCalistir, akisVarsayilanlari } from "./flows/akis";
+export type { AkisTanim, AkisAdim, AkisAlan, AkisDegerleri, AkisAdimSonucu, AkisTuretilen } from "./flows/akis";
+export { kazanDairesiAkisi } from "./flows/kazan-dairesi";
