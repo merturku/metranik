@@ -68,7 +68,7 @@ export default function MarketingLayout({
                 KVKK
               </Link>
             </nav>
-            <p className="max-w-xl text-xs text-text-tertiary">
+            <p className="w-full max-w-[640px] text-xs text-text-tertiary">
               Beta sürümü · Ön boyutlandırma aracıdır; nihai karar mühendis kontrolü gerektirir.
             </p>
           </div>
