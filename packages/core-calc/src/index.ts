@@ -1968,8 +1968,9 @@ export type { KesitCatlamisAtaletIcrInput, KesitCatlamisAtaletIcrOutput } from "
 export { evRuzgarDogalHavalandirma } from "./modules/ev-ruzgar-dogal-havalandirma";
 export type { EvRuzgarDogalHavalandirmaInput, EvRuzgarDogalHavalandirmaOutput } from "./modules/ev-ruzgar-dogal-havalandirma";
 export { akisCalistir, akisVarsayilanlari } from "./flows/akis";
-export type { AkisTanim, AkisAdim, AkisAlan, AkisDegerleri, AkisAdimSonucu, AkisTuretilen } from "./flows/akis";
+export type { AkisTanim, AkisAdim, AkisAlan, AkisDegerleri, AkisAdimSonucu, AkisTuretilen, AkisSayisalGirdi } from "./flows/akis";
 export { kazanDairesiAkisi } from "./flows/kazan-dairesi";
 export { motorBeslemeAkisi } from "./flows/motor-besleme";
 export { kolonTemelAkisi } from "./flows/kolon-temel";
 export { kanalFanAkisi } from "./flows/kanal-fan";
+export { yalitimGeriOdemeAkisi } from "./flows/yalitim-geri-odeme";

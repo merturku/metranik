@@ -2109,9 +2109,16 @@ Testler el hesabı + özdeşlik/sınır kontrolü. Üretici betik oturum scratch
 ### 5ew. Dördüncü hesap akışı: Havalandırma Kanalı ve Fan Motoru (Mekanik)
 
 - `flows/kanal-fan.ts` (`/akis/kanal-fan`): debi + hız → kanal çapı → sürtünme kaybı (Darcy) → fiting yerel kaybı → fan mil gücü → IEC 60072-1 standart motor. Debi ve kesit adım 1'den (Q = A·v) aktarılır; tek kritik hat, ekipman (filtre/serpantin) kayıpları ayrıca eklenmeli. Testte D, Δp'ler, P ve motor seçimi elle doğrulanır.
-- Not: bir "Ev ısı yalıtımı → yakıt maliyeti" akışı denendi, vazgeçildi: derece-gün modülü UA'yı girdi alıyor, akış turet'i kullanıcı alanlarına (alan m²) erişemediği için zincir kurulamadı. Gerekirse `turet`e kullanıcı değerleri geçirilmeli.
+- Not: bir "Ev ısı yalıtımı → yakıt maliyeti" akışı denendi, vazgeçildi: derece-gün modülü UA'yı girdi alıyor, akış turet'i kullanıcı alanlarına (alan m²) erişemediği için zincir kurulamadı. (§5ex'te çözüldü.)
 
 **Toplam: 4 akış; core-calc yeşil; core-calc ve web tsc temiz.**
+
+### 5ex. Akış motoruna kullanıcı değeri erişimi + beşinci akış: Mantolama Geri Ödeme (Ev)
+
+- `AkisAdim.turet(onceki, girdi)` artık ikinci argüman olarak tüm adımların kullanıcı değerlerini (sayıya çevrilmiş, varsayılanlı; `AkisSayisalGirdi`) alır. Böylece bir adımın alanı (örn. duvar alanı m²) sonraki adımlarda UA gibi türetilmiş girdiye girebilir; modül şeması fazladan alanı atar.
+- `flows/yalitim-geri-odeme.ts` (`/akis/yalitim-geri-odeme`): mevcut U → yalıtımlı U → derece-gün yıllık enerji (mevcut / yalıtımlı, aynı bina verileri) → basit geri ödeme. Azalma ≤ 0 ise geri ödeme adımı modül şemasıyla hata verir. Testte U, UA, enerji ve geri ödeme elle doğrulanır.
+
+**Toplam: 5 akış; core-calc yeşil; core-calc ve web tsc temiz.**
 
 ---
 

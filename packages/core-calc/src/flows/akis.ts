@@ -12,6 +12,9 @@ export interface AkisAlan {
   varsayilan: number | string;
 }
 
+/** Adım id → alan anahtarı → kullanıcı değeri (sayısal alanlar sayıya çevrilmiş, varsayılanlarla tamamlanmış). */
+export type AkisSayisalGirdi = Record<string, Record<string, number | string>>;
+
 export interface AkisTuretilen {
   etiket: string;
   deger: number;
@@ -26,7 +29,7 @@ export interface AkisAdim {
   modul: CalcModule<any, any>;
   alanlar: AkisAlan[];
   /** Önceki adım sonuçlarından bu adımın modül girdileri. */
-  turet?: (onceki: Record<string, CalcResult<unknown>>) => Record<string, number | string>;
+  turet?: (onceki: Record<string, CalcResult<unknown>>, girdi: AkisSayisalGirdi) => Record<string, number | string>;
   /** Kullanıcıya "önceki adımdan geldi" diye gösterilecek bilgi satırları. */
   turetilenBilgi?: (onceki: Record<string, CalcResult<unknown>>) => AkisTuretilen[];
   anaDeger: string;
@@ -64,6 +67,15 @@ export function akisVarsayilanlari(tanim: AkisTanim): AkisDegerleri {
 export function akisCalistir(tanim: AkisTanim, degerler: AkisDegerleri): AkisAdimSonucu[] {
   const sonuclar: AkisAdimSonucu[] = [];
   const onceki: Record<string, CalcResult<unknown>> = {};
+  const girdiler: AkisSayisalGirdi = {};
+  for (const a of tanim.adimlar) {
+    girdiler[a.id] = Object.fromEntries(
+      a.alanlar.map((f) => {
+        const v = degerler[a.id]?.[f.key] ?? f.varsayilan;
+        return [f.key, f.type === "number" ? sayiyaCevir(v) : v];
+      }),
+    );
+  }
   let durdu = false;
   for (const adim of tanim.adimlar) {
     if (durdu) {
@@ -77,7 +89,7 @@ export function akisCalistir(tanim: AkisTanim, degerler: AkisDegerleri): AkisAdi
       payload[f.key] = f.type === "number" ? sayiyaCevir(v) : v;
     }
     try {
-      Object.assign(payload, adim.turet ? adim.turet(onceki) : {});
+      Object.assign(payload, adim.turet ? adim.turet(onceki, girdiler) : {});
       const ayr = adim.modul.inputSchema.safeParse(payload);
       if (!ayr.success) {
         sonuclar.push({ durum: "hata", adim, mesaj: ayr.error.issues.map((i) => i.message).join("; ") || "Girdileri kontrol edin." });
