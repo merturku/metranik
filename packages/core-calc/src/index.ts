@@ -1972,3 +1972,4 @@ export type { AkisTanim, AkisAdim, AkisAlan, AkisDegerleri, AkisAdimSonucu, Akis
 export { kazanDairesiAkisi } from "./flows/kazan-dairesi";
 export { motorBeslemeAkisi } from "./flows/motor-besleme";
 export { kolonTemelAkisi } from "./flows/kolon-temel";
+export { kanalFanAkisi } from "./flows/kanal-fan";

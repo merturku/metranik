@@ -2106,6 +2106,13 @@ Testler el hesabı + özdeşlik/sınır kontrolü. Üretici betik oturum scratch
 
 **Toplam: 3 akış; core-calc 666 dosya / 1527 test yeşil; core-calc ve web tsc temiz.**
 
+### 5ew. Dördüncü hesap akışı: Havalandırma Kanalı ve Fan Motoru (Mekanik)
+
+- `flows/kanal-fan.ts` (`/akis/kanal-fan`): debi + hız → kanal çapı → sürtünme kaybı (Darcy) → fiting yerel kaybı → fan mil gücü → IEC 60072-1 standart motor. Debi ve kesit adım 1'den (Q = A·v) aktarılır; tek kritik hat, ekipman (filtre/serpantin) kayıpları ayrıca eklenmeli. Testte D, Δp'ler, P ve motor seçimi elle doğrulanır.
+- Not: bir "Ev ısı yalıtımı → yakıt maliyeti" akışı denendi, vazgeçildi: derece-gün modülü UA'yı girdi alıyor, akış turet'i kullanıcı alanlarına (alan m²) erişemediği için zincir kurulamadı. Gerekirse `turet`e kullanıcı değerleri geçirilmeli.
+
+**Toplam: 4 akış; core-calc yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)
