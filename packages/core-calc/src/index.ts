@@ -1970,3 +1970,4 @@ export type { EvRuzgarDogalHavalandirmaInput, EvRuzgarDogalHavalandirmaOutput } 
 export { akisCalistir, akisVarsayilanlari } from "./flows/akis";
 export type { AkisTanim, AkisAdim, AkisAlan, AkisDegerleri, AkisAdimSonucu, AkisTuretilen } from "./flows/akis";
 export { kazanDairesiAkisi } from "./flows/kazan-dairesi";
+export { motorBeslemeAkisi } from "./flows/motor-besleme";

@@ -2093,6 +2093,13 @@ Testler el hesabı + özdeşlik/sınır kontrolü. Üretici betik oturum scratch
 - **Offline PWA:** `app/manifest.ts`, `public/sw.js` (static/font/wasm önbellek-öncelikli, sayfalar ağ-öncelikli; `/api` ve 3. taraf önbelleğe alınmaz), `components/sw-kayit.tsx` (yalnız üretimde), ikonlar og.png'den kırpıldı (`sips`). Çevrimdışı davranış gerçek tarayıcıda denenmedi.
 - Kalan: Supabase ücretsiz hesabı açılıp anahtarların Vercel'e girilmesi (kullanıcı işi).
 
+### 5eu. İkinci hesap akışı: Motor Besleme Hattı (Elektrik)
+
+- `flows/motor-besleme.ts` (`/akis/motor-besleme`): motor anma akımı → gerilim düşümüne göre kesit → IEC 60228 standart kesit → kesici nominal akımı → kablo–koruma koordinasyonu (Ib ≤ In ≤ Iz, I2 ≤ 1,45·Iz) → doğrudan yol verme akımı. Iz döşeme koşuluna göre tablodan kullanıcı girdisi (tablo gömülmedi). Testte In, kesit, 25 mm²/63 A seçimleri ve I2 = 91,35 A elle doğrulanır; Iz < In'de uygunsuz.
+- `akislar.ts` listesine eklendi; sitemap ve `/akis` listesi otomatik alır.
+
+**Toplam: 2 akış; core-calc 663 dosya / 1524 test yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)
