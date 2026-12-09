@@ -2100,6 +2100,12 @@ Testler el hesabı + özdeşlik/sınır kontrolü. Üretici betik oturum scratch
 
 **Toplam: 2 akış; core-calc 663 dosya / 1524 test yeşil; core-calc ve web tsc temiz.**
 
+### 5ev. Üçüncü hesap akışı: Döşeme Yükünden Kolon ve Temele (İnşaat)
+
+- `flows/kolon-temel.ts` (`/akis/kolon-temel`): döşeme katman yükü → kolon eksenel yükü (etki alanı) → kolon ön kesiti (N/0,4fck) → tekil temel taban gerilmesi (q = N/A ± M/W, çekirdek koşulu). Yükler çarpanlı (TS 500) düzeyde akar; temelde izin gerilme limit düzeyi girdisi ve nihai zemin kontrolü hizmet yüküyle ayrıca yapılmalı (akış açıklamasında uyarı var). Testte g = 5,69 kN/m², N, kesit ve qmax elle doğrulanır.
+
+**Toplam: 3 akış; core-calc 666 dosya / 1530 test yeşil; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)
