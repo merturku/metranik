@@ -2134,6 +2134,12 @@ Kullanıcının paylaştığı projenik.com ekran görüntüsünde (Hızlı Eri�
 
 **Toplam: 6 akış; core-calc akış testleri yeşil (16); core-calc ve web tsc temiz.**
 
+### 5fb. Yedinci hesap akışı: Konut GES Geri Ödeme (Ev)
+
+`flows/ges-geri-odeme.ts` (`/akis/ges-geri-odeme`): günlük tüketim → gereken kWp → yıllık üretim (kWp ve güneşlenme adım 1'den) → basit geri ödeme (yatırım = kWp × ₺/kWp, tasarruf = üretim × tarife; öz tüketim/satış ayrımı, bozunum, fiyat artışı yok). Testte 3,556 kWp, 4380 kWh/yıl ve geri ödeme elle doğrulanır.
+
+**Toplam: 7 akış; core-calc akış testleri yeşil (18); core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)
