@@ -1974,3 +1974,4 @@ export { motorBeslemeAkisi } from "./flows/motor-besleme";
 export { kolonTemelAkisi } from "./flows/kolon-temel";
 export { kanalFanAkisi } from "./flows/kanal-fan";
 export { yalitimGeriOdemeAkisi } from "./flows/yalitim-geri-odeme";
+export { gesDiziAkisi } from "./flows/ges-dizi";

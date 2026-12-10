@@ -2128,6 +2128,12 @@ Kullanıcının paylaştığı projenik.com ekran görüntüsünde (Hızlı Eri�
 
 `/uygulama`'ya **Taslaklar** bölümü eklendi (projenik ekran görüntüsündeki karşılığı): bir modülde girdi varsayılandan değiştirilip hesaplanmadıysa (0,8 sn bekleme sonrası) `lib/taslaklar.ts` ile localStorage'a (`metranik.taslaklar`, en çok 10) yazılır; hesaplanınca silinir; her taslakta × ile elle silme. Taslak bağlantısı girdileri sorgu parametresi taşır, açılınca otomatik hesaplanır. Yapılmadı: Standart/Gelişmiş anahtarı, "Standart & Belge". tsc temiz; tarayıcıda denenmedi.
 
+### 5fa. Altıncı hesap akışı: GES Dizi Tasarımı (Elektrik)
+
+`flows/ges-dizi.ts` (`/akis/ges-dizi`): dizi panel sayısı (Voc/MPPT penceresi) → dizi DC kablo gerilim düşümü (sistem gerilimi = N·Vmp, akım = Imp) → string sigortası (Isc adım 1'den) → invertör gücü (N·string·panel Wp). Panel verisi adım 1'de bir kez girilir. Testte Voc(−10 °C) = 54,178 V → 18 panel, ΔV = 3,9 V (%0,522), sigorta 25 A, 29,7 kWp → 25 kW elle doğrulanır.
+
+**Toplam: 6 akış; core-calc akış testleri yeşil (16); core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)
