@@ -2140,6 +2140,12 @@ Kullanıcının paylaştığı projenik.com ekran görüntüsünde (Hızlı Eri�
 
 **Toplam: 7 akış; core-calc akış testleri yeşil (18); core-calc ve web tsc temiz.**
 
+### 5fc. Sekizinci hesap akışı: Sprinkler Sistemi (Mekanik/Yangın)
+
+`flows/sprinkler-sistemi.ts` (`/akis/sprinkler-sistemi`): yoğunluk/alan yöntemiyle tasarım debisi ve su deposu → besleme hattı Hazen-Williams kaybı (debi adım 1'in toplam debisi) → kaynak basıncı kontrolü (sprinkler basıncı + sürtünme + statik + alarm vanası + emniyet; verdict'li). Tehlike sınıfı yoğunluk/alan değerleri kullanıcı girdisi, tek besleme hattı varsayımı. Testte n = 12, Q = 1828,4 L/dk, Hazen-Williams ve gerekli basınç elle doğrulanır; yetersiz mevcut basınçta uygunsuz verdict.
+
+**Toplam: 8 akış; core-calc akış testleri yeşil (21); core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)
