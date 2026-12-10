@@ -2120,6 +2120,10 @@ Testler el hesabı + özdeşlik/sınır kontrolü. Üretici betik oturum scratch
 
 **Toplam: 5 akış; core-calc yeşil; core-calc ve web tsc temiz.**
 
+### 5ey. Kontrol Merkezi: Hızlı Erişim + rol süzgeci (2026-12-10)
+
+Kullanıcının paylaştığı projenik.com ekran görüntüsünde (Hızlı Erişim, rol bazlı ekran kurulumu, Taslaklar, Standart/Gelişmiş anahtarı, ~153/62/65/42/21/3 öğe; Mekanik'te "Standart & Belge" alt klasörü) bizde olmayanlar belirlendi. `/uygulama`'ya eklendi: ★ **Hızlı Erişim** (modül sayfasındaki mevcut favori yıldızından, `favorileriGetir()`), **rol süzgeci** (Tümü/Mekanik/Elektrik/İnşaat/Ev Sahibi; seçim `metranik.rol` localStorage'ında, "Tüm Modüller" listesini ve sayısını süzer). Yapılmadı: Taslaklar, Standart/Gelişmiş anahtarı, "Standart & Belge" (standart metni gömmeme kuralı §6 ile çelişir — yalnız atıf listesi olabilir, kapsam kararı gerekir). tsc temiz; tarayıcıda görsel denenmedi.
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)

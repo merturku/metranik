@@ -6,17 +6,52 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { MODUL_GRUPLARI, TUM_MODULLER, grupBasinaModulSayisi } from "@/lib/modules";
 import { getEnCokKullanilanlar, getRecentCalcs, type RecentCalc } from "@/lib/recent-calcs";
+import { favorileriGetir } from "@/lib/projeler";
+
+const ROL_KEY = "metranik.rol";
+// Rol → görünen modül grubu etiketleri (MODUL_GRUPLARI.label); "hepsi" süzme yapmaz.
+const ROLLER: { id: string; ad: string; gruplar: string[] | null }[] = [
+  { id: "hepsi", ad: "Tümü", gruplar: null },
+  { id: "mekanik", ad: "Mekanik", gruplar: ["Mekanik Tesisat"] },
+  { id: "elektrik", ad: "Elektrik", gruplar: ["Elektrik Tesisat"] },
+  { id: "insaat", ad: "İnşaat", gruplar: ["İnşaat Hesapları"] },
+  { id: "ev", ad: "Ev Sahibi", gruplar: ["Ev"] },
+];
 
 function KontrolMerkeziIcerik() {
   const searchParams = useSearchParams();
   const [arama, setArama] = useState(searchParams.get("q") ?? "");
   const [gecmis, setGecmis] = useState<RecentCalc[]>([]);
   const [enCok, setEnCok] = useState<ReturnType<typeof getEnCokKullanilanlar>>([]);
+  const [favoriler, setFavoriler] = useState<string[]>([]);
+  const [rol, setRolDurum] = useState("hepsi");
 
   useEffect(() => {
     setGecmis(getRecentCalcs());
     setEnCok(getEnCokKullanilanlar());
+    setFavoriler(favorileriGetir());
+    try {
+      const kayitli = window.localStorage.getItem(ROL_KEY);
+      if (kayitli && ROLLER.some((r) => r.id === kayitli)) setRolDurum(kayitli);
+    } catch {
+      /* localStorage kapalı */
+    }
   }, []);
+
+  function rolSec(id: string) {
+    setRolDurum(id);
+    try {
+      window.localStorage.setItem(ROL_KEY, id);
+    } catch {
+      /* localStorage kapalı */
+    }
+  }
+
+  const aktifRol = ROLLER.find((r) => r.id === rol) ?? ROLLER[0]!;
+  const gorunenGruplar = MODUL_GRUPLARI.filter((g) => aktifRol.gruplar === null || aktifRol.gruplar.includes(g.label));
+  const hizliErisim = favoriler
+    .map((id) => TUM_MODULLER.find((m) => m.id === id))
+    .filter((m): m is (typeof TUM_MODULLER)[number] => m !== undefined);
 
   const sonuclar =
     arama.trim().length > 0
@@ -53,6 +88,25 @@ function KontrolMerkeziIcerik() {
           </div>
         )}
       </div>
+
+      {hizliErisim.length > 0 && (
+        <section className="mt-10">
+          <h2 className="text-xs font-semibold uppercase tracking-wide text-text-tertiary">
+            <span aria-hidden>★</span> Hızlı Erişim
+          </h2>
+          <div className="mt-3 flex flex-wrap gap-2">
+            {hizliErisim.map((m) => (
+              <Link
+                key={m.id}
+                href={m.href}
+                className="rounded-[2px] border border-border px-3 py-1.5 text-xs text-text-secondary transition-colors duration-300 hover:border-accent hover:text-accent-text"
+              >
+                {m.title}
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="mt-10">
         <h2 className="text-xs font-semibold uppercase tracking-wide text-text-tertiary">
@@ -100,10 +154,27 @@ function KontrolMerkeziIcerik() {
 
       <section className="mt-10">
         <h2 className="text-xs font-semibold uppercase tracking-wide text-text-tertiary">
-          Tüm Modüller · {TUM_MODULLER.length}
+          Tüm Modüller · {gorunenGruplar.reduce((t, g) => t + grupBasinaModulSayisi(g), 0)}
         </h2>
+        <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label="Rol / disiplin süzgeci">
+          {ROLLER.map((r) => (
+            <button
+              key={r.id}
+              type="button"
+              aria-pressed={rol === r.id}
+              onClick={() => rolSec(r.id)}
+              className={`rounded-[2px] border px-3 py-1.5 text-xs transition-colors duration-300 ${
+                rol === r.id
+                  ? "border-accent text-accent-text"
+                  : "border-border text-text-secondary hover:border-accent hover:text-accent-text"
+              }`}
+            >
+              {r.ad}
+            </button>
+          ))}
+        </div>
         <div className="mt-4 flex flex-col gap-8">
-          {MODUL_GRUPLARI.map((grup) => (
+          {gorunenGruplar.map((grup) => (
             <div key={grup.label}>
               <p className="text-sm font-semibold text-text-primary">
                 <span aria-hidden>{kategoriEmoji(grup.label)}</span> {grup.label}{" "}
