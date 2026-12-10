@@ -5,6 +5,7 @@ import { kategoriEmoji } from "@/lib/kategori-emoji";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { MODUL_GRUPLARI, TUM_MODULLER, grupBasinaModulSayisi } from "@/lib/modules";
+import { taslaklariGetir, taslakSil, type Taslak } from "@/lib/taslaklar";
 import { getEnCokKullanilanlar, getRecentCalcs, type RecentCalc } from "@/lib/recent-calcs";
 import { favorileriGetir } from "@/lib/projeler";
 
@@ -25,11 +26,13 @@ function KontrolMerkeziIcerik() {
   const [enCok, setEnCok] = useState<ReturnType<typeof getEnCokKullanilanlar>>([]);
   const [favoriler, setFavoriler] = useState<string[]>([]);
   const [rol, setRolDurum] = useState("hepsi");
+  const [taslaklar, setTaslaklar] = useState<Taslak[]>([]);
 
   useEffect(() => {
     setGecmis(getRecentCalcs());
     setEnCok(getEnCokKullanilanlar());
     setFavoriler(favorileriGetir());
+    setTaslaklar(taslaklariGetir());
     try {
       const kayitli = window.localStorage.getItem(ROL_KEY);
       if (kayitli && ROLLER.some((r) => r.id === kayitli)) setRolDurum(kayitli);
@@ -103,6 +106,43 @@ function KontrolMerkeziIcerik() {
               >
                 {m.title}
               </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {taslaklar.length > 0 && (
+        <section className="mt-10">
+          <h2 className="text-xs font-semibold uppercase tracking-wide text-text-tertiary">
+            Taslaklar
+          </h2>
+          <p className="mt-1 text-xs text-text-tertiary">
+            Girdilerini değiştirdiğiniz ama hesaplamadığınız modüller (yalnız bu cihazda).
+          </p>
+          <div className="mt-3 flex flex-wrap gap-2">
+            {taslaklar.map((t) => (
+              <span
+                key={t.moduleId}
+                className="inline-flex items-center rounded-[2px] border border-border text-xs text-text-secondary"
+              >
+                <Link
+                  href={t.href}
+                  className="px-3 py-1.5 transition-colors duration-300 hover:text-accent-text"
+                >
+                  {t.title}
+                </Link>
+                <button
+                  type="button"
+                  aria-label={`${t.title} taslağını sil`}
+                  onClick={() => {
+                    taslakSil(t.moduleId);
+                    setTaslaklar(taslaklariGetir());
+                  }}
+                  className="border-l border-border px-2 py-1.5 text-text-tertiary hover:text-text-primary"
+                >
+                  ×
+                </button>
+              </span>
             ))}
           </div>
         </section>

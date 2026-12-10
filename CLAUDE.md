@@ -2124,6 +2124,10 @@ Testler el hesabı + özdeşlik/sınır kontrolü. Üretici betik oturum scratch
 
 Kullanıcının paylaştığı projenik.com ekran görüntüsünde (Hızlı Erişim, rol bazlı ekran kurulumu, Taslaklar, Standart/Gelişmiş anahtarı, ~153/62/65/42/21/3 öğe; Mekanik'te "Standart & Belge" alt klasörü) bizde olmayanlar belirlendi. `/uygulama`'ya eklendi: ★ **Hızlı Erişim** (modül sayfasındaki mevcut favori yıldızından, `favorileriGetir()`), **rol süzgeci** (Tümü/Mekanik/Elektrik/İnşaat/Ev Sahibi; seçim `metranik.rol` localStorage'ında, "Tüm Modüller" listesini ve sayısını süzer). Yapılmadı: Taslaklar, Standart/Gelişmiş anahtarı, "Standart & Belge" (standart metni gömmeme kuralı §6 ile çelişir — yalnız atıf listesi olabilir, kapsam kararı gerekir). tsc temiz; tarayıcıda görsel denenmedi.
 
+### 5ez. Taslaklar (2026-12-10)
+
+`/uygulama`'ya **Taslaklar** bölümü eklendi (projenik ekran görüntüsündeki karşılığı): bir modülde girdi varsayılandan değiştirilip hesaplanmadıysa (0,8 sn bekleme sonrası) `lib/taslaklar.ts` ile localStorage'a (`metranik.taslaklar`, en çok 10) yazılır; hesaplanınca silinir; her taslakta × ile elle silme. Taslak bağlantısı girdileri sorgu parametresi taşır, açılınca otomatik hesaplanır. Yapılmadı: Standart/Gelişmiş anahtarı, "Standart & Belge". tsc temiz; tarayıcıda denenmedi.
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)

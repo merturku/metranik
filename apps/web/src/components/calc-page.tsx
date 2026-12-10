@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { CalcModule, CalcResult } from "@metranik/core-calc";
 import { recordCalc, bugunSayisi } from "@/lib/recent-calcs";
+import { taslakKaydet, taslakSil } from "@/lib/taslaklar";
 import { firmaGetir, firmaCsvSatirlari } from "@/lib/firma";
 import { FirmaBasligi } from "@/components/firma-basligi";
 import { DuyarlilikGrafigi } from "@/components/duyarlilik-grafigi";
@@ -135,6 +136,22 @@ export function CalcPage<I extends Record<string, unknown>, O>({
     return `${window.location.origin}${window.location.pathname}?${q.toString()}`;
   }
 
+  // Taslak: girdiler varsayılandan farklı ve sonuç yokken (hesaplanınca silinir) kaydedilir.
+  useEffect(() => {
+    if (sonuc) return;
+    const degisti = fields.some((f) => String(values[f.key]) !== String(defaults[f.key]));
+    if (!degisti) return;
+    const t = setTimeout(() => {
+      taslakKaydet({
+        moduleId: mod.id,
+        title: mod.title,
+        href: paylasimUrl().replace(window.location.origin, ""),
+      });
+    }, 800);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [values, sonuc]);
+
   const [favori, setFavori] = useState(false);
   useEffect(() => {
     setFavori(favoriMi(mod.id));
@@ -249,6 +266,7 @@ export function CalcPage<I extends Record<string, unknown>, O>({
       return;
     }
     setHata(null);
+    taslakSil(mod.id);
     const yeniSonuc = mod.compute(ayristirilmis.data);
     setSonuc(yeniSonuc);
     recordCalc({
