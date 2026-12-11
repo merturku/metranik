@@ -1978,3 +1978,4 @@ export { gesDiziAkisi } from "./flows/ges-dizi";
 export { gesGeriOdemeAkisi } from "./flows/ges-geri-odeme";
 export { sprinklerSistemiAkisi } from "./flows/sprinkler-sistemi";
 export { kompanzasyonSistemiAkisi } from "./flows/kompanzasyon-sistemi";
+export { betonarmeKirisAkisi } from "./flows/betonarme-kiris";

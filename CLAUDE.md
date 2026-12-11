@@ -2152,6 +2152,12 @@ Kullanıcının paylaştığı projenik.com ekran görüntüsünde (Hızlı Eri�
 
 **Toplam: 9 akış; core-calc akış testleri yeşil (24); core-calc ve web tsc temiz.**
 
+### 5fe. Onuncu hesap akışı: Betonarme Kiriş (İnşaat)
+
+`flows/betonarme-kiris.ts` (`/akis/betonarme-kiris`): basit mesnetli kiriş tesirleri (çarpanlı yük) → tek donatılı eğilme donatısı (Mmaks adım 1'den) → etriye asgari oranı/azami aralık (fck ve b adım 2'den) → hizmet yükü sehimi (I = b·h³/12 brüt kesit, L/250). Kesme dayanımı kontrolü bilerek yok: mevcut "Kesme Kuvveti Kapasitesi" modülünün 0,35√fck·bw·d tanımı TS 500'ün Vc/Vcr tanımlarıyla birebir örtüşüp örtüşmediği teyit edilmeden zincire alınmadı. Testte M = 202,5 kNm, As, ρmin, smaks ve sehim elle doğrulanır.
+
+**Toplam: 10 akış; core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)
