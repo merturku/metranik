@@ -1977,3 +1977,4 @@ export { yalitimGeriOdemeAkisi } from "./flows/yalitim-geri-odeme";
 export { gesDiziAkisi } from "./flows/ges-dizi";
 export { gesGeriOdemeAkisi } from "./flows/ges-geri-odeme";
 export { sprinklerSistemiAkisi } from "./flows/sprinkler-sistemi";
+export { kompanzasyonSistemiAkisi } from "./flows/kompanzasyon-sistemi";

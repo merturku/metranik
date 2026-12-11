@@ -2146,6 +2146,12 @@ Kullanıcının paylaştığı projenik.com ekran görüntüsünde (Hızlı Eri�
 
 **Toplam: 8 akış; core-calc akış testleri yeşil (21); core-calc ve web tsc temiz.**
 
+### 5fd. Dokuzuncu hesap akışı: Reaktif Güç Kompanzasyonu (Elektrik)
+
+`flows/kompanzasyon-sistemi.ts` (`/akis/kompanzasyon-sistemi`): hedef cosφ için banka gücü ve standart kademe (kurulu kvar adım 1'den) → şebeke rezonans mertebesi kontrolü (verdict'li) → kondansatör kolu tasarım akımı. Seri reaktör/harmonik akışı yok. Testte Qc, 25 kvar × 12 = 300 kvar, h = √(Ssc/Qc) ve In elle doğrulanır; riskli harmoniğe yakın h'de uygunsuz.
+
+**Toplam: 9 akış; core-calc akış testleri yeşil (24); core-calc ve web tsc temiz.**
+
 ---
 
 ## Sonuç: Proje Tamamlandı (2026-09-29)
